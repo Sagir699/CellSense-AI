@@ -1,0 +1,33 @@
+import {PGlite} from '@electric-sql/pglite'
+import fs from 'node:fs/promises'
+import assert from 'node:assert/strict'
+const db=new PGlite()
+await db.exec(`CREATE ROLE anon; CREATE ROLE authenticated; CREATE ROLE service_role BYPASSRLS; CREATE SCHEMA auth; CREATE TABLE auth.users(id uuid primary key); CREATE FUNCTION auth.uid() RETURNS uuid LANGUAGE sql STABLE AS $$ SELECT nullif(current_setting('request.jwt.claim.sub',true),'')::uuid $$; GRANT USAGE ON SCHEMA auth TO authenticated;`)
+const root=new URL('../',import.meta.url)
+for(const name of ['01_schema.sql','02_catalog_seed.sql','03_research_refresh.sql','04_price_research_refresh.sql']){const sql=await fs.readFile(new URL(`database/${name}`,root),'utf8');await db.exec(sql);await db.exec(sql)}
+assert.equal((await db.query('SELECT count(*)::int n FROM cellsense_catalog')).rows[0].n,524)
+await db.exec("UPDATE cellsense_catalog SET reference_price=123, processor='User-maintained processor' WHERE id=503")
+await db.exec(await fs.readFile(new URL('database/03_research_refresh.sql',root),'utf8'))
+assert.equal(Number((await db.query('SELECT reference_price FROM cellsense_catalog WHERE id=503')).rows[0].reference_price),123)
+assert.equal((await db.query('SELECT processor FROM cellsense_catalog WHERE id=503')).rows[0].processor,'User-maintained processor')
+await db.exec("UPDATE cellsense_catalog SET reference_price=1, price_date='2020-01-01', price_history='[{\"price\":1,\"date\":\"2020-01-01\"}]' WHERE id=503")
+await db.exec(await fs.readFile(new URL('database/04_price_research_refresh.sql',root),'utf8'))
+const corrected=(await db.query('SELECT reference_price,price_history FROM cellsense_catalog WHERE id=503')).rows[0]
+assert.equal(Number(corrected.reference_price),262);assert.deepEqual(corrected.price_history,[])
+await db.exec("UPDATE cellsense_catalog SET reference_price=333,price_date='2026-11-26',price_basis='Newer listing' WHERE id=503")
+await db.exec(await fs.readFile(new URL('database/04_price_research_refresh.sql',root),'utf8'))
+assert.equal(Number((await db.query('SELECT reference_price FROM cellsense_catalog WHERE id=503')).rows[0].reference_price),333)
+await db.exec("UPDATE cellsense_catalog SET reference_price=444,price_date='2026-11-20',price_basis='Matched retailer listing (PricesAPI)' WHERE id=503")
+await db.exec(await fs.readFile(new URL('database/04_price_research_refresh.sql',root),'utf8'))
+assert.equal(Number((await db.query('SELECT reference_price FROM cellsense_catalog WHERE id=503')).rows[0].reference_price),444)
+await db.exec(`INSERT INTO auth.users VALUES ('00000000-0000-0000-0000-000000000001'),('00000000-0000-0000-0000-000000000002'); SET ROLE authenticated; SET request.jwt.claim.sub='00000000-0000-0000-0000-000000000001'; INSERT INTO cellsense_profiles(user_id,data) VALUES ('00000000-0000-0000-0000-000000000001','{"favorites":[1]}');`)
+assert.equal((await db.query('SELECT * FROM cellsense_profiles')).rows.length,1)
+await assert.rejects(db.exec(`INSERT INTO cellsense_profiles(user_id) VALUES ('00000000-0000-0000-0000-000000000002')`))
+await db.exec(`SET request.jwt.claim.sub='00000000-0000-0000-0000-000000000002'`)
+assert.equal((await db.query('SELECT * FROM cellsense_profiles')).rows.length,0)
+await assert.rejects(db.query('SELECT * FROM cellsense_catalog'))
+await assert.rejects(db.query('SELECT * FROM cellsense_reviews'))
+await db.exec(`RESET ROLE`)
+await assert.rejects(db.exec(`INSERT INTO cellsense_reviews(user_id,phone_id,rating,body) VALUES ('00000000-0000-0000-0000-000000000001',1,6,'A valid length review')`))
+console.log('PASS: schema and seed execute twice; 524 IDs preserved; owner-only RLS; cross-user insert denied; public catalogue/review access denied; rating constraint.')
+await db.close()

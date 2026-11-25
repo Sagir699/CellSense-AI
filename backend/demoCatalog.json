@@ -1,0 +1,1955 @@
+{
+  "prices": {
+    "9": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "19": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "5": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "13": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "20": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "18": {
+      "price": 55,
+      "basis": "heuristic estimate"
+    },
+    "24": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "12": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "8": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "6": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "10": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "16": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "17": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "21": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "14": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "7": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "22": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "396": {
+      "price": 60,
+      "basis": "heuristic estimate"
+    },
+    "533": {
+      "price": 130,
+      "basis": "heuristic estimate"
+    },
+    "30": {
+      "price": 110,
+      "basis": "heuristic estimate"
+    },
+    "32": {
+      "price": 150,
+      "basis": "heuristic estimate"
+    },
+    "33": {
+      "price": 100,
+      "basis": "heuristic estimate"
+    },
+    "503": {
+      "price": 242,
+      "basis": "published resale reference (Sep/Oct 2026)"
+    },
+    "34": {
+      "price": 125,
+      "basis": "heuristic estimate"
+    },
+    "504": {
+      "price": 283,
+      "basis": "published resale reference (Sep/Oct 2026)"
+    },
+    "36": {
+      "price": 210,
+      "basis": "heuristic estimate"
+    },
+    "35": {
+      "price": 210,
+      "basis": "heuristic estimate"
+    },
+    "37": {
+      "price": 285,
+      "basis": "heuristic estimate"
+    },
+    "505": {
+      "price": 387,
+      "basis": "published resale reference (Sep/Oct 2026)"
+    },
+    "38": {
+      "price": 230,
+      "basis": "heuristic estimate"
+    },
+    "1": {
+      "price": 509.97,
+      "basis": "stored-offer median, mixed variants"
+    },
+    "41": {
+      "price": 425,
+      "basis": "heuristic estimate"
+    },
+    "506": {
+      "price": 526,
+      "basis": "published resale reference (Sep/Oct 2026)"
+    },
+    "534": {
+      "price": 245,
+      "basis": "heuristic estimate"
+    },
+    "40": {
+      "price": 295,
+      "basis": "heuristic estimate"
+    },
+    "43": {
+      "price": 465,
+      "basis": "heuristic estimate"
+    },
+    "535": {
+      "price": 368,
+      "basis": "published resale reference (Sep/Oct 2026)"
+    },
+    "42": {
+      "price": 460,
+      "basis": "heuristic estimate"
+    },
+    "31": {
+      "price": 95,
+      "basis": "heuristic estimate"
+    },
+    "44": {
+      "price": 95,
+      "basis": "heuristic estimate"
+    },
+    "28": {
+      "price": 130,
+      "basis": "heuristic estimate"
+    },
+    "563": {
+      "price": 375,
+      "basis": "heuristic estimate"
+    },
+    "176": {
+      "price": 145,
+      "basis": "heuristic estimate"
+    },
+    "390": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "149": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "145": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "26": {
+      "price": 60,
+      "basis": "heuristic estimate"
+    },
+    "113": {
+      "price": 60,
+      "basis": "heuristic estimate"
+    },
+    "45": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "157": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "319": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "137": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "246": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "247": {
+      "price": 60,
+      "basis": "heuristic estimate"
+    },
+    "295": {
+      "price": 75,
+      "basis": "heuristic estimate"
+    },
+    "153": {
+      "price": 60,
+      "basis": "heuristic estimate"
+    },
+    "366": {
+      "price": 75,
+      "basis": "heuristic estimate"
+    },
+    "2": {
+      "price": 75,
+      "basis": "heuristic estimate"
+    },
+    "3": {
+      "price": 95,
+      "basis": "heuristic estimate"
+    },
+    "27": {
+      "price": 105,
+      "basis": "heuristic estimate"
+    },
+    "139": {
+      "price": 60,
+      "basis": "heuristic estimate"
+    },
+    "177": {
+      "price": 75,
+      "basis": "heuristic estimate"
+    },
+    "142": {
+      "price": 105,
+      "basis": "heuristic estimate"
+    },
+    "141": {
+      "price": 90,
+      "basis": "heuristic estimate"
+    },
+    "138": {
+      "price": 60,
+      "basis": "heuristic estimate"
+    },
+    "385": {
+      "price": 60,
+      "basis": "heuristic estimate"
+    },
+    "367": {
+      "price": 60,
+      "basis": "heuristic estimate"
+    },
+    "429": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "201": {
+      "price": 60,
+      "basis": "heuristic estimate"
+    },
+    "223": {
+      "price": 75,
+      "basis": "heuristic estimate"
+    },
+    "154": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "144": {
+      "price": 60,
+      "basis": "heuristic estimate"
+    },
+    "146": {
+      "price": 70,
+      "basis": "heuristic estimate"
+    },
+    "271": {
+      "price": 60,
+      "basis": "heuristic estimate"
+    },
+    "352": {
+      "price": 60,
+      "basis": "heuristic estimate"
+    },
+    "199": {
+      "price": 90,
+      "basis": "heuristic estimate"
+    },
+    "87": {
+      "price": 90,
+      "basis": "heuristic estimate"
+    },
+    "380": {
+      "price": 195,
+      "basis": "heuristic estimate"
+    },
+    "466": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "480": {
+      "price": 75,
+      "basis": "heuristic estimate"
+    },
+    "66": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "134": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "130": {
+      "price": 60,
+      "basis": "heuristic estimate"
+    },
+    "96": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "116": {
+      "price": 195,
+      "basis": "heuristic estimate"
+    },
+    "111": {
+      "price": 330,
+      "basis": "heuristic estimate"
+    },
+    "544": {
+      "price": 205,
+      "basis": "heuristic estimate"
+    },
+    "118": {
+      "price": 174,
+      "basis": "published resale reference (Sep/Oct 2026)"
+    },
+    "117": {
+      "price": 330,
+      "basis": "heuristic estimate"
+    },
+    "545": {
+      "price": 235,
+      "basis": "heuristic estimate"
+    },
+    "120": {
+      "price": 255,
+      "basis": "published resale reference (Sep/Oct 2026)"
+    },
+    "119": {
+      "price": 330,
+      "basis": "heuristic estimate"
+    },
+    "121": {
+      "price": 195,
+      "basis": "heuristic estimate"
+    },
+    "515": {
+      "price": 365,
+      "basis": "published resale reference (Sep/Oct 2026)"
+    },
+    "516": {
+      "price": 415,
+      "basis": "heuristic estimate"
+    },
+    "122": {
+      "price": 105,
+      "basis": "heuristic estimate"
+    },
+    "546": {
+      "price": 327,
+      "basis": "published resale reference (Sep/Oct 2026)"
+    },
+    "135": {
+      "price": 215,
+      "basis": "heuristic estimate"
+    },
+    "562": {
+      "price": 100,
+      "basis": "heuristic estimate"
+    },
+    "126": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "125": {
+      "price": 55,
+      "basis": "heuristic estimate"
+    },
+    "123": {
+      "price": 55,
+      "basis": "heuristic estimate"
+    },
+    "127": {
+      "price": 55,
+      "basis": "heuristic estimate"
+    },
+    "132": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "128": {
+      "price": 75,
+      "basis": "heuristic estimate"
+    },
+    "129": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "90": {
+      "price": 85,
+      "basis": "heuristic estimate"
+    },
+    "110": {
+      "price": 95,
+      "basis": "heuristic estimate"
+    },
+    "85": {
+      "price": 95,
+      "basis": "heuristic estimate"
+    },
+    "133": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "131": {
+      "price": 55,
+      "basis": "heuristic estimate"
+    },
+    "124": {
+      "price": 75,
+      "basis": "heuristic estimate"
+    },
+    "143": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "549": {
+      "price": 140,
+      "basis": "heuristic estimate"
+    },
+    "550": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "551": {
+      "price": 195,
+      "basis": "heuristic estimate"
+    },
+    "525": {
+      "price": 125,
+      "basis": "heuristic estimate"
+    },
+    "526": {
+      "price": 245,
+      "basis": "heuristic estimate"
+    },
+    "530": {
+      "price": 55,
+      "basis": "heuristic estimate"
+    },
+    "552": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "557": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "556": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "356": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "482": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "317": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "312": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "270": {
+      "price": 60,
+      "basis": "heuristic estimate"
+    },
+    "250": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "178": {
+      "price": 60,
+      "basis": "heuristic estimate"
+    },
+    "175": {
+      "price": 60,
+      "basis": "heuristic estimate"
+    },
+    "67": {
+      "price": 60,
+      "basis": "heuristic estimate"
+    },
+    "46": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "4": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "455": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "29": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "407": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "478": {
+      "price": 125,
+      "basis": "heuristic estimate"
+    },
+    "238": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "252": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "106": {
+      "price": 195,
+      "basis": "heuristic estimate"
+    },
+    "140": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "148": {
+      "price": 55,
+      "basis": "heuristic estimate"
+    },
+    "147": {
+      "price": 75,
+      "basis": "heuristic estimate"
+    },
+    "173": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "168": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "164": {
+      "price": 55,
+      "basis": "heuristic estimate"
+    },
+    "158": {
+      "price": 75,
+      "basis": "heuristic estimate"
+    },
+    "163": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "160": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "161": {
+      "price": 55,
+      "basis": "heuristic estimate"
+    },
+    "165": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "167": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "101": {
+      "price": 170,
+      "basis": "heuristic estimate"
+    },
+    "104": {
+      "price": 210,
+      "basis": "heuristic estimate"
+    },
+    "69": {
+      "price": 300,
+      "basis": "heuristic estimate"
+    },
+    "180": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "408": {
+      "price": 75,
+      "basis": "heuristic estimate"
+    },
+    "159": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "166": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "169": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "170": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "105": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "150": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "98": {
+      "price": 75,
+      "basis": "heuristic estimate"
+    },
+    "179": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "189": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "93": {
+      "price": 105,
+      "basis": "heuristic estimate"
+    },
+    "485": {
+      "price": 75,
+      "basis": "heuristic estimate"
+    },
+    "490": {
+      "price": 90,
+      "basis": "heuristic estimate"
+    },
+    "430": {
+      "price": 75,
+      "basis": "heuristic estimate"
+    },
+    "92": {
+      "price": 150,
+      "basis": "heuristic estimate"
+    },
+    "88": {
+      "price": 215,
+      "basis": "heuristic estimate"
+    },
+    "82": {
+      "price": 245,
+      "basis": "heuristic estimate"
+    },
+    "209": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "205": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "195": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "191": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "212": {
+      "price": 55,
+      "basis": "heuristic estimate"
+    },
+    "208": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "196": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "187": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "97": {
+      "price": 105,
+      "basis": "heuristic estimate"
+    },
+    "218": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "109": {
+      "price": 90,
+      "basis": "heuristic estimate"
+    },
+    "83": {
+      "price": 145,
+      "basis": "heuristic estimate"
+    },
+    "215": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "207": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "197": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "188": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "68": {
+      "price": 195,
+      "basis": "heuristic estimate"
+    },
+    "151": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "219": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "198": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "216": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "172": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "162": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "203": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "217": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "108": {
+      "price": 145,
+      "basis": "heuristic estimate"
+    },
+    "174": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "193": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "183": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "186": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "95": {
+      "price": 130,
+      "basis": "heuristic estimate"
+    },
+    "94": {
+      "price": 145,
+      "basis": "heuristic estimate"
+    },
+    "202": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "182": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "206": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "214": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "89": {
+      "price": 150,
+      "basis": "heuristic estimate"
+    },
+    "102": {
+      "price": 150,
+      "basis": "heuristic estimate"
+    },
+    "210": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "86": {
+      "price": 195,
+      "basis": "heuristic estimate"
+    },
+    "136": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "454": {
+      "price": 170,
+      "basis": "heuristic estimate"
+    },
+    "181": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "192": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "484": {
+      "price": 85,
+      "basis": "heuristic estimate"
+    },
+    "491": {
+      "price": 165,
+      "basis": "heuristic estimate"
+    },
+    "107": {
+      "price": 145,
+      "basis": "heuristic estimate"
+    },
+    "156": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "155": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "194": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "481": {
+      "price": 105,
+      "basis": "heuristic estimate"
+    },
+    "483": {
+      "price": 75,
+      "basis": "heuristic estimate"
+    },
+    "213": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "91": {
+      "price": 170,
+      "basis": "heuristic estimate"
+    },
+    "220": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "185": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "428": {
+      "price": 135,
+      "basis": "heuristic estimate"
+    },
+    "432": {
+      "price": 105,
+      "basis": "heuristic estimate"
+    },
+    "171": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "190": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "184": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "229": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "103": {
+      "price": 90,
+      "basis": "heuristic estimate"
+    },
+    "447": {
+      "price": 120,
+      "basis": "heuristic estimate"
+    },
+    "486": {
+      "price": 105,
+      "basis": "heuristic estimate"
+    },
+    "487": {
+      "price": 130,
+      "basis": "heuristic estimate"
+    },
+    "489": {
+      "price": 130,
+      "basis": "heuristic estimate"
+    },
+    "488": {
+      "price": 105,
+      "basis": "heuristic estimate"
+    },
+    "235": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "231": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "234": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "227": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "225": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "228": {
+      "price": 75,
+      "basis": "heuristic estimate"
+    },
+    "237": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "233": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "230": {
+      "price": 75,
+      "basis": "heuristic estimate"
+    },
+    "249": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "255": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "244": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "257": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "256": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "251": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "254": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "258": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "253": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "239": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "241": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "240": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "242": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "232": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "222": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "243": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "226": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "248": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "266": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "264": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "261": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "265": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "259": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "262": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "263": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "260": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "267": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "268": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "245": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "273": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "280": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "278": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "272": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "269": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "281": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "286": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "293": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "283": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "282": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "294": {
+      "price": 75,
+      "basis": "heuristic estimate"
+    },
+    "285": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "287": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "291": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "284": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "274": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "276": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "288": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "303": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "307": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "290": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "306": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "308": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "304": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "275": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "309": {
+      "price": 55,
+      "basis": "heuristic estimate"
+    },
+    "277": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "279": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "292": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "311": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "313": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "310": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "289": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "297": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "298": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "299": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "300": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "314": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "529": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "318": {
+      "price": 65,
+      "basis": "heuristic estimate"
+    },
+    "301": {
+      "price": 65,
+      "basis": "heuristic estimate"
+    },
+    "302": {
+      "price": 65,
+      "basis": "heuristic estimate"
+    },
+    "315": {
+      "price": 65,
+      "basis": "heuristic estimate"
+    },
+    "296": {
+      "price": 65,
+      "basis": "heuristic estimate"
+    },
+    "316": {
+      "price": 65,
+      "basis": "heuristic estimate"
+    },
+    "321": {
+      "price": 65,
+      "basis": "heuristic estimate"
+    },
+    "326": {
+      "price": 65,
+      "basis": "heuristic estimate"
+    },
+    "323": {
+      "price": 65,
+      "basis": "heuristic estimate"
+    },
+    "325": {
+      "price": 65,
+      "basis": "heuristic estimate"
+    },
+    "329": {
+      "price": 65,
+      "basis": "heuristic estimate"
+    },
+    "328": {
+      "price": 65,
+      "basis": "heuristic estimate"
+    },
+    "322": {
+      "price": 65,
+      "basis": "heuristic estimate"
+    },
+    "327": {
+      "price": 65,
+      "basis": "heuristic estimate"
+    },
+    "324": {
+      "price": 65,
+      "basis": "heuristic estimate"
+    },
+    "333": {
+      "price": 65,
+      "basis": "heuristic estimate"
+    },
+    "528": {
+      "price": 195,
+      "basis": "heuristic estimate"
+    },
+    "332": {
+      "price": 65,
+      "basis": "heuristic estimate"
+    },
+    "330": {
+      "price": 65,
+      "basis": "heuristic estimate"
+    },
+    "331": {
+      "price": 65,
+      "basis": "heuristic estimate"
+    },
+    "334": {
+      "price": 65,
+      "basis": "heuristic estimate"
+    },
+    "335": {
+      "price": 65,
+      "basis": "heuristic estimate"
+    },
+    "336": {
+      "price": 65,
+      "basis": "heuristic estimate"
+    },
+    "527": {
+      "price": 65,
+      "basis": "heuristic estimate"
+    },
+    "337": {
+      "price": 65,
+      "basis": "heuristic estimate"
+    },
+    "338": {
+      "price": 65,
+      "basis": "heuristic estimate"
+    },
+    "365": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "339": {
+      "price": 55,
+      "basis": "heuristic estimate"
+    },
+    "354": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "353": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "361": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "370": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "342": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "364": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "357": {
+      "price": 55,
+      "basis": "heuristic estimate"
+    },
+    "347": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "359": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "341": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "348": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "358": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "345": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "350": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "382": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "346": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "379": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "360": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "351": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "372": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "344": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "343": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "373": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "355": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "371": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "376": {
+      "price": 55,
+      "basis": "heuristic estimate"
+    },
+    "378": {
+      "price": 55,
+      "basis": "heuristic estimate"
+    },
+    "381": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "558": {
+      "price": 140,
+      "basis": "heuristic estimate"
+    },
+    "369": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "559": {
+      "price": 195,
+      "basis": "heuristic estimate"
+    },
+    "39": {
+      "price": 150,
+      "basis": "heuristic estimate"
+    },
+    "368": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "383": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "374": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "401": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "377": {
+      "price": 55,
+      "basis": "heuristic estimate"
+    },
+    "363": {
+      "price": 75,
+      "basis": "heuristic estimate"
+    },
+    "386": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "375": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "349": {
+      "price": 135,
+      "basis": "heuristic estimate"
+    },
+    "391": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "394": {
+      "price": 55,
+      "basis": "heuristic estimate"
+    },
+    "395": {
+      "price": 55,
+      "basis": "heuristic estimate"
+    },
+    "398": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "400": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "397": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "387": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "399": {
+      "price": 55,
+      "basis": "heuristic estimate"
+    },
+    "393": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "402": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "389": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "392": {
+      "price": 55,
+      "basis": "heuristic estimate"
+    },
+    "531": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "517": {
+      "price": 55,
+      "basis": "heuristic estimate"
+    },
+    "561": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "536": {
+      "price": 65,
+      "basis": "heuristic estimate"
+    },
+    "537": {
+      "price": 65,
+      "basis": "heuristic estimate"
+    },
+    "538": {
+      "price": 65,
+      "basis": "heuristic estimate"
+    },
+    "539": {
+      "price": 65,
+      "basis": "heuristic estimate"
+    },
+    "518": {
+      "price": 65,
+      "basis": "heuristic estimate"
+    },
+    "520": {
+      "price": 65,
+      "basis": "heuristic estimate"
+    },
+    "540": {
+      "price": 100,
+      "basis": "heuristic estimate"
+    },
+    "519": {
+      "price": 65,
+      "basis": "heuristic estimate"
+    },
+    "541": {
+      "price": 65,
+      "basis": "heuristic estimate"
+    },
+    "514": {
+      "price": 136,
+      "basis": "published resale reference (Sep/Oct 2026)"
+    },
+    "512": {
+      "price": 65,
+      "basis": "heuristic estimate"
+    },
+    "513": {
+      "price": 65,
+      "basis": "heuristic estimate"
+    },
+    "507": {
+      "price": 238,
+      "basis": "published resale reference (Sep/Oct 2026)"
+    },
+    "542": {
+      "price": 245,
+      "basis": "heuristic estimate"
+    },
+    "508": {
+      "price": 105,
+      "basis": "heuristic estimate"
+    },
+    "509": {
+      "price": 323,
+      "basis": "published resale reference (Sep/Oct 2026)"
+    },
+    "543": {
+      "price": 330,
+      "basis": "heuristic estimate"
+    },
+    "510": {
+      "price": 450,
+      "basis": "heuristic estimate"
+    },
+    "511": {
+      "price": 450,
+      "basis": "heuristic estimate"
+    },
+    "564": {
+      "price": 265,
+      "basis": "heuristic estimate"
+    },
+    "25": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "431": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "204": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "362": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "521": {
+      "price": 245,
+      "basis": "heuristic estimate"
+    },
+    "522": {
+      "price": 125,
+      "basis": "heuristic estimate"
+    },
+    "555": {
+      "price": 100,
+      "basis": "heuristic estimate"
+    },
+    "553": {
+      "price": 195,
+      "basis": "heuristic estimate"
+    },
+    "554": {
+      "price": 75,
+      "basis": "heuristic estimate"
+    },
+    "523": {
+      "price": 245,
+      "basis": "heuristic estimate"
+    },
+    "305": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "500": {
+      "price": 120,
+      "basis": "heuristic estimate"
+    },
+    "560": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "501": {
+      "price": 180,
+      "basis": "heuristic estimate"
+    },
+    "495": {
+      "price": 215,
+      "basis": "heuristic estimate"
+    },
+    "405": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "406": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "409": {
+      "price": 75,
+      "basis": "heuristic estimate"
+    },
+    "411": {
+      "price": 55,
+      "basis": "heuristic estimate"
+    },
+    "412": {
+      "price": 55,
+      "basis": "heuristic estimate"
+    },
+    "414": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "415": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "413": {
+      "price": 55,
+      "basis": "heuristic estimate"
+    },
+    "416": {
+      "price": 55,
+      "basis": "heuristic estimate"
+    },
+    "417": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "418": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "420": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "419": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "547": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "421": {
+      "price": 55,
+      "basis": "heuristic estimate"
+    },
+    "422": {
+      "price": 55,
+      "basis": "heuristic estimate"
+    },
+    "425": {
+      "price": 55,
+      "basis": "heuristic estimate"
+    },
+    "424": {
+      "price": 55,
+      "basis": "heuristic estimate"
+    },
+    "423": {
+      "price": 55,
+      "basis": "heuristic estimate"
+    },
+    "427": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "434": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "433": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "548": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "426": {
+      "price": 55,
+      "basis": "heuristic estimate"
+    },
+    "524": {
+      "price": 55,
+      "basis": "heuristic estimate"
+    },
+    "435": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "436": {
+      "price": 55,
+      "basis": "heuristic estimate"
+    },
+    "438": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "439": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "446": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "443": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "441": {
+      "price": 55,
+      "basis": "heuristic estimate"
+    },
+    "437": {
+      "price": 55,
+      "basis": "heuristic estimate"
+    },
+    "442": {
+      "price": 55,
+      "basis": "heuristic estimate"
+    },
+    "440": {
+      "price": 55,
+      "basis": "heuristic estimate"
+    },
+    "444": {
+      "price": 55,
+      "basis": "heuristic estimate"
+    },
+    "445": {
+      "price": 45,
+      "basis": "heuristic estimate"
+    },
+    "532": {
+      "price": 190,
+      "basis": "heuristic estimate"
+    }
+  },
+  "excludedIds": [
+    152,
+    11,
+    15,
+    448,
+    211,
+    236,
+    221,
+    65,
+    476,
+    463,
+    475,
+    462,
+    451,
+    474,
+    473,
+    461,
+    472,
+    460,
+    453,
+    459,
+    468,
+    450,
+    467,
+    471,
+    470,
+    464,
+    469,
+    477,
+    458,
+    456,
+    449,
+    479,
+    457,
+    452,
+    465,
+    384,
+    410,
+    115,
+    492,
+    112,
+    388,
+    224,
+    200,
+    114,
+    340,
+    100,
+    99,
+    81,
+    320
+  ]
+}

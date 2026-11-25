@@ -1,0 +1,182 @@
+[
+  {
+    "id": 1,
+    "variant": "",
+    "currency": "USD",
+    "phone_id": 1,
+    "retailer": "Walmart - The Phone Guys",
+    "price_usd": 432.99,
+    "product_url": "https://www.walmart.com/ip/Apple-iPhone-15-Pro-T-Mobile-128GB-Blue-Titanium/20848711257?wmlspartner=wlpa&selectedSellerId=102819097&veh=seo_fpl&cn=google",
+    "last_checked": "2026-11-22T12:46:48.958+00:00"
+  },
+  {
+    "id": 2,
+    "variant": "",
+    "currency": "USD",
+    "phone_id": 1,
+    "retailer": "eBay - gangshengtong",
+    "price_usd": 821.12,
+    "product_url": "https://www.ebay.com/itm/127989991908?chn=ps&mkevt=1&mkcid=28&var=429162187802&google_free_listing_action=view_item",
+    "last_checked": "2026-11-22T12:46:50.071+00:00"
+  },
+  {
+    "id": 3,
+    "variant": "",
+    "currency": "USD",
+    "phone_id": 1,
+    "retailer": "TikTok Shop",
+    "price_usd": 654,
+    "product_url": "https://shop.tiktok.com/us/pdp/iphone-15-pro-1tb-blue-unlocked-acceptable-condition-apple/1732656287450108884",
+    "last_checked": "2026-11-22T12:46:50.697+00:00"
+  },
+  {
+    "id": 4,
+    "variant": "",
+    "currency": "USD",
+    "phone_id": 1,
+    "retailer": "The Device Depot",
+    "price_usd": 607.05,
+    "product_url": "https://thedevicedepot.com/products/apple-iphone-15-pro-1?variant=43427528114327&country=US&currency=USD",
+    "last_checked": "2026-11-22T12:46:51.235+00:00"
+  },
+  {
+    "id": 5,
+    "variant": "",
+    "currency": "USD",
+    "phone_id": 1,
+    "retailer": "Whatnot",
+    "price_usd": 550,
+    "product_url": "https://www.whatnot.com/en-GB/listing/TGlzdGluZ05vZGU6MTMxOTk1MTQ4Nw==",
+    "last_checked": "2026-11-22T12:46:51.672+00:00"
+  },
+  {
+    "id": 6,
+    "variant": "",
+    "currency": "USD",
+    "phone_id": 1,
+    "retailer": "leopardhorseranch.com",
+    "price_usd": 221.78,
+    "product_url": "https://leopardhorseranch.com/products/fully-unlocked-apple-iphone-15-pro-cell-phone-128gb-8gb-ram-blue-titanium/251373196/",
+    "last_checked": "2026-11-22T12:46:52.218+00:00"
+  },
+  {
+    "id": 7,
+    "variant": "",
+    "currency": "USD",
+    "phone_id": 1,
+    "retailer": "elettrodomestici.shop",
+    "price_usd": 439.6,
+    "product_url": "https://elettrodomestici.shop/products/straight-talk-apple-iphone-15-pro-1tb-blue-prepaid-smartphone/251773281/",
+    "last_checked": "2026-11-22T12:46:53.346+00:00"
+  },
+  {
+    "id": 8,
+    "variant": "",
+    "currency": "USD",
+    "phone_id": 1,
+    "retailer": "Walmart",
+    "price_usd": 443.99,
+    "product_url": "https://www.walmart.com/ip/Apple-iPhone-15-Pro-128GB-Blue-Titanium/5033033602?wmlspartner=wlpa&selectedSellerId=0&veh=seo_fpl&cn=google",
+    "last_checked": "2026-11-22T12:46:53.922+00:00"
+  },
+  {
+    "id": 9,
+    "variant": "",
+    "currency": "USD",
+    "phone_id": 1,
+    "retailer": "eBay - kang20-20",
+    "price_usd": 710.53,
+    "product_url": "https://www.ebay.com/itm/860107639830?chn=ps&mkevt=1&mkcid=28&var=617261553243&google_free_listing_action=view_item",
+    "last_checked": "2026-11-22T12:46:54.448+00:00"
+  },
+  {
+    "id": 10,
+    "variant": "",
+    "currency": "USD",
+    "phone_id": 1,
+    "retailer": "The Device Depot",
+    "price_usd": 664.05,
+    "product_url": "https://thedevicedepot.com/products/apple-iphone-15-pro-1?variant=43427528245399&country=US&currency=USD",
+    "last_checked": "2026-11-22T12:46:55.002+00:00"
+  },
+  {
+    "id": 11,
+    "variant": "",
+    "currency": "USD",
+    "phone_id": 1,
+    "retailer": "Walmart - Premium Beauty US",
+    "price_usd": 450,
+    "product_url": "https://www.walmart.com/ip/Apple-iPhone-15-Pro-Carrier-Unlocked-128GB-Blue-Titanium/20811912185?wmlspartner=wlpa&selectedSellerId=101410470&veh=seo_fpl&cn=google",
+    "last_checked": "2026-11-22T12:46:55.597+00:00"
+  },
+  {
+    "id": 12,
+    "variant": "",
+    "currency": "USD",
+    "phone_id": 1,
+    "retailer": "elettrodomestici.shop",
+    "price_usd": 221.78,
+    "product_url": "https://www.elettrodomestici.shop/products/fully-unlocked-apple-iphone-15-pro-cell-phone-128gb-8gb-ram-blue-titanium/251373196/",
+    "last_checked": "2026-11-22T12:46:56.212+00:00"
+  },
+  {
+    "id": 13,
+    "variant": "",
+    "currency": "USD",
+    "phone_id": 1,
+    "retailer": "Walmart - Ingram Micro Services LLC",
+    "price_usd": 538,
+    "product_url": "https://www.walmart.com/ip/Apple-iPhone-15-Pro-Carrier-Unlocked-256GB-Blue-Titanium/20860054611?wmlspartner=wlpa&selectedSellerId=103044452&veh=seo_fpl&cn=google",
+    "last_checked": "2026-11-22T12:46:56.826+00:00"
+  },
+  {
+    "id": 14,
+    "variant": "",
+    "currency": "USD",
+    "phone_id": 1,
+    "retailer": "Walmart - Cellularstream",
+    "price_usd": 499.97,
+    "product_url": "https://www.walmart.com/ip/Apple-iPhone-15-Pro-Carrier-Unlocked-256GB-Blue-Titanium/20860054611?wmlspartner=wlpa&selectedSellerId=101002994&veh=seo_fpl&cn=google",
+    "last_checked": "2026-11-22T12:46:57.338+00:00"
+  },
+  {
+    "id": 15,
+    "variant": "",
+    "currency": "USD",
+    "phone_id": 1,
+    "retailer": "Walmart - Cellularstream",
+    "price_usd": 709.95,
+    "product_url": "https://www.walmart.com/ip/Apple-iPhone-15-Pro-Carrier-Unlocked-1TB-Blue-Titanium/20853957191?wmlspartner=wlpa&selectedSellerId=101002994&veh=seo_fpl&cn=google",
+    "last_checked": "2026-11-22T12:46:57.953+00:00"
+  },
+  {
+    "id": 16,
+    "variant": "",
+    "currency": "USD",
+    "phone_id": 1,
+    "retailer": "Walmart - BREED",
+    "price_usd": 448,
+    "product_url": "https://www.walmart.com/ip/Apple-iPhone-15-Pro-Carrier-Unlocked-128GB-Blue-Titanium/20811912185?wmlspartner=wlpa&selectedSellerId=442&veh=seo_fpl&cn=google",
+    "last_checked": "2026-11-22T12:46:58.467+00:00"
+  },
+  {
+    "id": 17,
+    "variant": "",
+    "currency": "USD",
+    "phone_id": 1,
+    "retailer": "Walmart - The Phone Guys",
+    "price_usd": 451.59,
+    "product_url": "https://www.walmart.com/ip/Apple-iPhone-15-Pro-Carrier-Unlocked-128GB-Blue-Titanium/20811912185?wmlspartner=wlpa&selectedSellerId=102819097&veh=seo_fpl&cn=google",
+    "last_checked": "2026-11-22T12:46:58.977+00:00"
+  },
+  {
+    "id": 18,
+    "variant": "",
+    "currency": "USD",
+    "phone_id": 1,
+    "retailer": "eBay - networkstore",
+    "price_usd": 519.97,
+    "product_url": "https://www.ebay.com/itm/325943999586?chn=ps&mkevt=1&mkcid=28&var=514991340864&google_free_listing_action=view_item",
+    "last_checked": "2026-11-22T12:46:59.517+00:00"
+  }
+]

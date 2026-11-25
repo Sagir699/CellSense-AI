@@ -1,0 +1,551 @@
+{
+  "checked_at": "2026-11-24",
+  "method": "First unlocked storage variant with active listings shown by source, not a buyable individual offer or a sale price. Regional conditions vary.",
+  "references": [
+    {
+      "id": 533,
+      "name": "iPhone 11",
+      "reference_price": 154,
+      "price_basis": "Marketplace average asking price",
+      "price_date": "2026-11-24",
+      "price_variant": "64 GB, US unlocked listings, mixed conditions, before tax; 96 listings",
+      "price_source": "https://swappa.com/prices/apple-iphone-11",
+      "listing_count": 96,
+      "storage_gb": 64
+    },
+    {
+      "id": 32,
+      "name": "iPhone 11 Pro Max",
+      "reference_price": 228,
+      "price_basis": "Marketplace average asking price",
+      "price_date": "2026-11-24",
+      "price_variant": "64 GB, US unlocked listings, mixed conditions, before tax; 23 listings",
+      "price_source": "https://swappa.com/prices/apple-iphone-11-pro-max",
+      "listing_count": 23,
+      "storage_gb": 64
+    },
+    {
+      "id": 33,
+      "name": "iPhone 12 mini",
+      "reference_price": 158,
+      "price_basis": "Marketplace average asking price",
+      "price_date": "2026-11-24",
+      "price_variant": "64 GB, US unlocked listings, mixed conditions, before tax; 46 listings",
+      "price_source": "https://swappa.com/prices/apple-iphone-12-mini",
+      "listing_count": 46,
+      "storage_gb": 64
+    },
+    {
+      "id": 34,
+      "name": "iPhone 13 mini",
+      "reference_price": 252,
+      "price_basis": "Marketplace average asking price",
+      "price_date": "2026-11-24",
+      "price_variant": "128 GB, US unlocked listings, mixed conditions, before tax; 120 listings",
+      "price_source": "https://swappa.com/prices/apple-iphone-13-mini",
+      "listing_count": 120,
+      "storage_gb": 128
+    },
+    {
+      "id": 36,
+      "name": "iPhone 14 Plus",
+      "reference_price": 316,
+      "price_basis": "Marketplace average asking price",
+      "price_date": "2026-11-24",
+      "price_variant": "128 GB, US unlocked listings, mixed conditions, before tax; 63 listings",
+      "price_source": "https://swappa.com/prices/apple-iphone-14-plus",
+      "listing_count": 63,
+      "storage_gb": 128
+    },
+    {
+      "id": 35,
+      "name": "iPhone 14 Pro",
+      "reference_price": 402,
+      "price_basis": "Marketplace average asking price",
+      "price_date": "2026-11-24",
+      "price_variant": "128 GB, US unlocked listings, mixed conditions, before tax; 103 listings",
+      "price_source": "https://swappa.com/prices/apple-iphone-14-pro",
+      "listing_count": 103,
+      "storage_gb": 128
+    },
+    {
+      "id": 37,
+      "name": "iPhone 14 Pro Max",
+      "reference_price": 492,
+      "price_basis": "Marketplace average asking price",
+      "price_date": "2026-11-24",
+      "price_variant": "256 GB, US unlocked listings, mixed conditions, before tax; 109 listings",
+      "price_source": "https://swappa.com/prices/apple-iphone-14-pro-max",
+      "listing_count": 109,
+      "storage_gb": 256
+    },
+    {
+      "id": 505,
+      "name": "iPhone 15",
+      "reference_price": 421,
+      "price_basis": "Marketplace average asking price",
+      "price_date": "2026-11-24",
+      "price_variant": "128 GB, US unlocked listings, mixed conditions, before tax; 180 listings",
+      "price_source": "https://swappa.com/prices/apple-iphone-15",
+      "listing_count": 180,
+      "storage_gb": 128
+    },
+    {
+      "id": 38,
+      "name": "iPhone 15 Plus",
+      "reference_price": 440,
+      "price_basis": "Marketplace average asking price",
+      "price_date": "2026-11-24",
+      "price_variant": "128 GB, US unlocked listings, mixed conditions, before tax; 94 listings",
+      "price_source": "https://swappa.com/prices/apple-iphone-15-plus",
+      "listing_count": 94,
+      "storage_gb": 128
+    },
+    {
+      "id": 1,
+      "name": "iPhone 15 Pro",
+      "reference_price": 538,
+      "price_basis": "Marketplace average asking price",
+      "price_date": "2026-11-24",
+      "price_variant": "256 GB, US unlocked listings, mixed conditions, before tax; 128 listings",
+      "price_source": "https://swappa.com/prices/apple-iphone-15-pro",
+      "listing_count": 128,
+      "storage_gb": 256
+    },
+    {
+      "id": 41,
+      "name": "iPhone 15 Pro Max",
+      "reference_price": 592,
+      "price_basis": "Marketplace average asking price",
+      "price_date": "2026-11-24",
+      "price_variant": "256 GB, US unlocked listings, mixed conditions, before tax; 237 listings",
+      "price_source": "https://swappa.com/prices/apple-iphone-15-pro-max",
+      "listing_count": 237,
+      "storage_gb": 256
+    },
+    {
+      "id": 506,
+      "name": "iPhone 16",
+      "reference_price": 579,
+      "price_basis": "Marketplace average asking price",
+      "price_date": "2026-11-24",
+      "price_variant": "128 GB, US unlocked listings, mixed conditions, before tax; 103 listings",
+      "price_source": "https://swappa.com/prices/apple-iphone-16",
+      "listing_count": 103,
+      "storage_gb": 128
+    },
+    {
+      "id": 534,
+      "name": "iPhone 16 Plus",
+      "reference_price": 593,
+      "price_basis": "Marketplace average asking price",
+      "price_date": "2026-11-24",
+      "price_variant": "128 GB, US unlocked listings, mixed conditions, before tax; 159 listings",
+      "price_source": "https://swappa.com/prices/apple-iphone-16-plus",
+      "listing_count": 159,
+      "storage_gb": 128
+    },
+    {
+      "id": 40,
+      "name": "iPhone 16 Pro",
+      "reference_price": 709,
+      "price_basis": "Marketplace average asking price",
+      "price_date": "2026-11-24",
+      "price_variant": "256 GB, US unlocked listings, mixed conditions, before tax; 159 listings",
+      "price_source": "https://swappa.com/prices/apple-iphone-16-pro",
+      "listing_count": 159,
+      "storage_gb": 256
+    },
+    {
+      "id": 43,
+      "name": "iPhone 16 Pro Max",
+      "reference_price": 765,
+      "price_basis": "Marketplace average asking price",
+      "price_date": "2026-11-24",
+      "price_variant": "256 GB, US unlocked listings, mixed conditions, before tax; 242 listings",
+      "price_source": "https://swappa.com/prices/apple-iphone-16-pro-max",
+      "listing_count": 242,
+      "storage_gb": 256
+    },
+    {
+      "id": 535,
+      "name": "iPhone 16e",
+      "reference_price": 411,
+      "price_basis": "Marketplace average asking price",
+      "price_date": "2026-11-24",
+      "price_variant": "128 GB, US unlocked listings, mixed conditions, before tax; 63 listings",
+      "price_source": "https://swappa.com/prices/apple-iphone-16e",
+      "listing_count": 63,
+      "storage_gb": 128
+    },
+    {
+      "id": 42,
+      "name": "iPhone 17 Pro",
+      "reference_price": 954,
+      "price_basis": "Marketplace average asking price",
+      "price_date": "2026-11-24",
+      "price_variant": "256 GB, US unlocked listings, mixed conditions, before tax; 130 listings",
+      "price_source": "https://swappa.com/prices/apple-iphone-17-pro",
+      "listing_count": 130,
+      "storage_gb": 256
+    },
+    {
+      "id": 31,
+      "name": "iPhone 8",
+      "reference_price": 84,
+      "price_basis": "Marketplace average asking price",
+      "price_date": "2026-11-24",
+      "price_variant": "64 GB, US unlocked listings, mixed conditions, before tax; 35 listings",
+      "price_source": "https://swappa.com/prices/apple-iphone-8",
+      "listing_count": 35,
+      "storage_gb": 64
+    },
+    {
+      "id": 111,
+      "name": "Pixel 6 Pro",
+      "reference_price": 326,
+      "price_basis": "Marketplace average asking price",
+      "price_date": "2026-11-24",
+      "price_variant": "256 GB, US unlocked listings, mixed conditions, before tax; 1 listings",
+      "price_source": "https://swappa.com/prices/google-pixel-6-pro",
+      "listing_count": 1,
+      "storage_gb": 256
+    },
+    {
+      "id": 544,
+      "name": "Pixel 6a",
+      "reference_price": 165,
+      "price_basis": "Marketplace average asking price",
+      "price_date": "2026-11-24",
+      "price_variant": "128 GB, US unlocked listings, mixed conditions, before tax; 1 listings",
+      "price_source": "https://swappa.com/prices/google-pixel-6a",
+      "listing_count": 1,
+      "storage_gb": 128
+    },
+    {
+      "id": 118,
+      "name": "Pixel 7",
+      "reference_price": 213,
+      "price_basis": "Marketplace average asking price",
+      "price_date": "2026-11-24",
+      "price_variant": "128 GB, US unlocked listings, mixed conditions, before tax; 21 listings",
+      "price_source": "https://swappa.com/prices/google-pixel-7",
+      "listing_count": 21,
+      "storage_gb": 128
+    },
+    {
+      "id": 117,
+      "name": "Pixel 7 Pro",
+      "reference_price": 308,
+      "price_basis": "Marketplace average asking price",
+      "price_date": "2026-11-24",
+      "price_variant": "128 GB, US unlocked listings, mixed conditions, before tax; 17 listings",
+      "price_source": "https://swappa.com/prices/google-pixel-7-pro",
+      "listing_count": 17,
+      "storage_gb": 128
+    },
+    {
+      "id": 545,
+      "name": "Pixel 7a",
+      "reference_price": 215,
+      "price_basis": "Marketplace average asking price",
+      "price_date": "2026-11-24",
+      "price_variant": "128 GB, US unlocked listings, mixed conditions, before tax; 13 listings",
+      "price_source": "https://swappa.com/prices/google-pixel-7a",
+      "listing_count": 13,
+      "storage_gb": 128
+    },
+    {
+      "id": 119,
+      "name": "Pixel 8 Pro",
+      "reference_price": 329,
+      "price_basis": "Marketplace average asking price",
+      "price_date": "2026-11-24",
+      "price_variant": "128 GB, US unlocked listings, mixed conditions, before tax; 19 listings",
+      "price_source": "https://swappa.com/prices/google-pixel-8-pro",
+      "listing_count": 19,
+      "storage_gb": 128
+    },
+    {
+      "id": 121,
+      "name": "Pixel 8a",
+      "reference_price": 276,
+      "price_basis": "Marketplace average asking price",
+      "price_date": "2026-11-24",
+      "price_variant": "128 GB, US unlocked listings, mixed conditions, before tax; 40 listings",
+      "price_source": "https://swappa.com/prices/google-pixel-8a",
+      "listing_count": 40,
+      "storage_gb": 128
+    },
+    {
+      "id": 515,
+      "name": "Pixel 9",
+      "reference_price": 377,
+      "price_basis": "Marketplace average asking price",
+      "price_date": "2026-11-24",
+      "price_variant": "128 GB, US unlocked listings, mixed conditions, before tax; 27 listings",
+      "price_source": "https://swappa.com/prices/google-pixel-9",
+      "listing_count": 27,
+      "storage_gb": 128
+    },
+    {
+      "id": 516,
+      "name": "Pixel 9 Pro",
+      "reference_price": 494,
+      "price_basis": "Marketplace average asking price",
+      "price_date": "2026-11-24",
+      "price_variant": "256 GB, US unlocked listings, mixed conditions, before tax; 23 listings",
+      "price_source": "https://swappa.com/prices/google-pixel-9-pro",
+      "listing_count": 23,
+      "storage_gb": 256
+    },
+    {
+      "id": 122,
+      "name": "Pixel 9 Pro Fold",
+      "reference_price": 735,
+      "price_basis": "Marketplace average asking price",
+      "price_date": "2026-11-24",
+      "price_variant": "256 GB, US unlocked listings, mixed conditions, before tax; 4 listings",
+      "price_source": "https://swappa.com/prices/google-pixel-9-pro-fold",
+      "listing_count": 4,
+      "storage_gb": 256
+    },
+    {
+      "id": 546,
+      "name": "Pixel 9a",
+      "reference_price": 334,
+      "price_basis": "Marketplace average asking price",
+      "price_date": "2026-11-24",
+      "price_variant": "128 GB, US unlocked listings, mixed conditions, before tax; 20 listings",
+      "price_source": "https://swappa.com/prices/google-pixel-9a",
+      "listing_count": 20,
+      "storage_gb": 128
+    },
+    {
+      "id": 539,
+      "name": "Galaxy A14 5G",
+      "reference_price": 112,
+      "price_basis": "Marketplace average asking price",
+      "price_date": "2026-11-24",
+      "price_variant": "64 GB, US unlocked listings, mixed conditions, before tax; 3 listings",
+      "price_source": "https://swappa.com/prices/samsung-galaxy-a14-5g",
+      "listing_count": 3,
+      "storage_gb": 64
+    },
+    {
+      "id": 520,
+      "name": "Galaxy A15 5G",
+      "reference_price": 124,
+      "price_basis": "Marketplace average asking price",
+      "price_date": "2026-11-24",
+      "price_variant": "128 GB, US unlocked listings, mixed conditions, before tax; 1 listings",
+      "price_source": "https://swappa.com/prices/samsung-galaxy-a15-5g",
+      "listing_count": 1,
+      "storage_gb": 128
+    },
+    {
+      "id": 519,
+      "name": "Galaxy A25 5G",
+      "reference_price": 153,
+      "price_basis": "Marketplace average asking price",
+      "price_date": "2026-11-24",
+      "price_variant": "128 GB, US unlocked listings, mixed conditions, before tax; 2 listings",
+      "price_source": "https://swappa.com/prices/samsung-galaxy-a25-5g",
+      "listing_count": 2,
+      "storage_gb": 128
+    },
+    {
+      "id": 514,
+      "name": "Galaxy A35 5G",
+      "reference_price": 191,
+      "price_basis": "Marketplace average asking price",
+      "price_date": "2026-11-24",
+      "price_variant": "128 GB, US unlocked listings, mixed conditions, before tax; 2 listings",
+      "price_source": "https://swappa.com/prices/samsung-galaxy-a35-5g",
+      "listing_count": 2,
+      "storage_gb": 128
+    },
+    {
+      "id": 512,
+      "name": "Galaxy A54 5G",
+      "reference_price": 202,
+      "price_basis": "Marketplace average asking price",
+      "price_date": "2026-11-24",
+      "price_variant": "128 GB, US unlocked listings, mixed conditions, before tax; 6 listings",
+      "price_source": "https://swappa.com/prices/samsung-galaxy-a54-5g",
+      "listing_count": 6,
+      "storage_gb": 128
+    },
+    {
+      "id": 542,
+      "name": "Galaxy S23 Plus",
+      "reference_price": 315,
+      "price_basis": "Marketplace average asking price",
+      "price_date": "2026-11-24",
+      "price_variant": "256 GB, US unlocked listings, mixed conditions, before tax; 10 listings",
+      "price_source": "https://swappa.com/prices/samsung-galaxy-s23-plus",
+      "listing_count": 10,
+      "storage_gb": 256
+    },
+    {
+      "id": 508,
+      "name": "Galaxy S23 Ultra",
+      "reference_price": 466,
+      "price_basis": "Marketplace average asking price",
+      "price_date": "2026-11-24",
+      "price_variant": "256 GB, US unlocked listings, mixed conditions, before tax; 14 listings",
+      "price_source": "https://swappa.com/prices/samsung-galaxy-s23-ultra",
+      "listing_count": 14,
+      "storage_gb": 256
+    },
+    {
+      "id": 509,
+      "name": "Galaxy S24",
+      "reference_price": 370,
+      "price_basis": "Marketplace average asking price",
+      "price_date": "2026-11-24",
+      "price_variant": "128 GB, US unlocked listings, mixed conditions, before tax; 30 listings",
+      "price_source": "https://swappa.com/prices/samsung-galaxy-s24",
+      "listing_count": 30,
+      "storage_gb": 128
+    },
+    {
+      "id": 543,
+      "name": "Galaxy S24 Plus",
+      "reference_price": 461,
+      "price_basis": "Marketplace average asking price",
+      "price_date": "2026-11-24",
+      "price_variant": "256 GB, US unlocked listings, mixed conditions, before tax; 21 listings",
+      "price_source": "https://swappa.com/prices/samsung-galaxy-s24-plus",
+      "listing_count": 21,
+      "storage_gb": 256
+    },
+    {
+      "id": 510,
+      "name": "Galaxy S24 Ultra",
+      "reference_price": 618,
+      "price_basis": "Marketplace average asking price",
+      "price_date": "2026-11-24",
+      "price_variant": "256 GB, US unlocked listings, mixed conditions, before tax; 62 listings",
+      "price_source": "https://swappa.com/prices/samsung-galaxy-s24-ultra",
+      "listing_count": 62,
+      "storage_gb": 256
+    },
+    {
+      "id": 511,
+      "name": "Galaxy S25 Ultra",
+      "reference_price": 753,
+      "price_basis": "Marketplace average asking price",
+      "price_date": "2026-11-24",
+      "price_variant": "256 GB, US unlocked listings, mixed conditions, before tax; 43 listings",
+      "price_source": "https://swappa.com/prices/samsung-galaxy-s25-ultra",
+      "listing_count": 43,
+      "storage_gb": 256
+    },
+    {
+      "id": 30,
+      "name": "iPhone 11 Pro",
+      "reference_price": 193,
+      "price_basis": "Marketplace average asking price",
+      "price_date": "2026-11-24",
+      "price_variant": "64 GB, US unlocked listings, mixed conditions, before tax; 37 listings",
+      "price_source": "https://swappa.com/prices/apple-iphone-11-pro",
+      "listing_count": 37,
+      "storage_gb": 64
+    },
+    {
+      "id": 503,
+      "name": "iPhone 13",
+      "reference_price": 262,
+      "price_basis": "Marketplace average asking price",
+      "price_date": "2026-11-24",
+      "price_variant": "128 GB, US unlocked listings, mixed conditions, before tax; 199 listings",
+      "price_source": "https://swappa.com/prices/apple-iphone-13",
+      "listing_count": 199,
+      "storage_gb": 128
+    },
+    {
+      "id": 504,
+      "name": "iPhone 14",
+      "reference_price": 303,
+      "price_basis": "Marketplace average asking price",
+      "price_date": "2026-11-24",
+      "price_variant": "128 GB, US unlocked listings, mixed conditions, before tax; 262 listings",
+      "price_source": "https://swappa.com/prices/apple-iphone-14",
+      "listing_count": 262,
+      "storage_gb": 128
+    },
+    {
+      "id": 507,
+      "name": "Galaxy S23",
+      "reference_price": 265,
+      "price_basis": "Marketplace average asking price",
+      "price_date": "2026-11-24",
+      "price_variant": "128 GB, US unlocked listings, mixed conditions, before tax; 17 listings",
+      "price_source": "https://swappa.com/prices/samsung-galaxy-s23",
+      "listing_count": 17,
+      "storage_gb": 128
+    },
+    {
+      "id": 120,
+      "name": "Pixel 8",
+      "reference_price": 271,
+      "price_basis": "Marketplace average asking price",
+      "price_date": "2026-11-24",
+      "price_variant": "128 GB, US unlocked listings, mixed conditions, before tax; 32 listings",
+      "price_source": "https://swappa.com/prices/google-pixel-8",
+      "listing_count": 32,
+      "storage_gb": 128
+    }
+  ],
+  "unavailable": [
+    {
+      "id": 116,
+      "name": "Pixel 6",
+      "url": "https://swappa.com/prices/google-pixel-6",
+      "reason": "No unlocked variant with active listings found in retrieved page"
+    },
+    {
+      "id": 536,
+      "name": "Galaxy A05",
+      "url": "https://swappa.com/prices/samsung-galaxy-a05",
+      "reason": "No unlocked variant with active listings found in retrieved page"
+    },
+    {
+      "id": 537,
+      "name": "Galaxy A05s",
+      "url": "https://swappa.com/prices/samsung-galaxy-a05s",
+      "reason": "No unlocked variant with active listings found in retrieved page"
+    },
+    {
+      "id": 538,
+      "name": "Galaxy A06",
+      "url": "https://swappa.com/prices/samsung-galaxy-a06",
+      "reason": "No unlocked variant with active listings found in retrieved page"
+    },
+    {
+      "id": 518,
+      "name": "Galaxy A15",
+      "url": "https://swappa.com/prices/samsung-galaxy-a15",
+      "reason": "No unlocked variant with active listings found in retrieved page"
+    },
+    {
+      "id": 540,
+      "name": "Galaxy A24 4G",
+      "url": "https://swappa.com/prices/samsung-galaxy-a24-4g",
+      "reason": "No unlocked variant with active listings found in retrieved page"
+    },
+    {
+      "id": 541,
+      "name": "Galaxy A34 5G",
+      "url": "https://swappa.com/prices/samsung-galaxy-a34-5g",
+      "reason": "No unlocked variant with active listings found in retrieved page"
+    },
+    {
+      "id": 513,
+      "name": "Galaxy A55 5G",
+      "url": "https://swappa.com/prices/samsung-galaxy-a55-5g",
+      "reason": "No unlocked variant with active listings found in retrieved page"
+    }
+  ]
+}

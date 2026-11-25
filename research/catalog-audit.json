@@ -1,0 +1,7969 @@
+{
+  "total": 524,
+  "active": 456,
+  "coreSpecChecked": 25,
+  "priced": 45,
+  "marketplaceReferences": 45,
+  "aliases": {
+    "207": 68,
+    "413": 517,
+    "433": 427
+  },
+  "records": [
+    {
+      "id": 152,
+      "brand": "Abit",
+      "name": "Abit Heart 401AB",
+      "status": "archived",
+      "reason": "Non-smartphone or inherited excluded record; retained in raw backup",
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 9,
+      "brand": "Alcatel",
+      "name": "1 (2021)",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 19,
+      "brand": "Alcatel",
+      "name": "10.16G",
+      "status": "archived",
+      "reason": "Non-smartphone or inherited excluded record; retained in raw backup",
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 5,
+      "brand": "Alcatel",
+      "name": "1B (2022)",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 13,
+      "brand": "Alcatel",
+      "name": "1c (2019)",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 20,
+      "brand": "Alcatel",
+      "name": "1L (2021)",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 18,
+      "brand": "Alcatel",
+      "name": "1L Pro (2021)",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 24,
+      "brand": "Alcatel",
+      "name": "1s",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 12,
+      "brand": "Alcatel",
+      "name": "1S (2020)",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 8,
+      "brand": "Alcatel",
+      "name": "1S (2021)",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 6,
+      "brand": "Alcatel",
+      "name": "1SE (2020)",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 11,
+      "brand": "Alcatel",
+      "name": "1T 10",
+      "status": "archived",
+      "reason": "Non-smartphone or inherited excluded record; retained in raw backup",
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 10,
+      "brand": "Alcatel",
+      "name": "1V (2020)",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 16,
+      "brand": "Alcatel",
+      "name": "1V (2021)",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 17,
+      "brand": "Alcatel",
+      "name": "1x (2019)",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 15,
+      "brand": "Alcatel",
+      "name": "3T 10",
+      "status": "archived",
+      "reason": "Non-smartphone or inherited excluded record; retained in raw backup",
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 21,
+      "brand": "Alcatel",
+      "name": "HC 1000",
+      "status": "archived",
+      "reason": "Non-smartphone or inherited excluded record; retained in raw backup",
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 14,
+      "brand": "Alcatel",
+      "name": "OT 153",
+      "status": "archived",
+      "reason": "Non-smartphone or inherited excluded record; retained in raw backup",
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 7,
+      "brand": "Alcatel",
+      "name": "OT 155",
+      "status": "archived",
+      "reason": "Non-smartphone or inherited excluded record; retained in raw backup",
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 22,
+      "brand": "Alcatel",
+      "name": "OT 156",
+      "status": "archived",
+      "reason": "Non-smartphone or inherited excluded record; retained in raw backup",
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 448,
+      "brand": "Aligator",
+      "name": "Aligator A910 4G",
+      "status": "archived",
+      "reason": "Non-smartphone or inherited excluded record; retained in raw backup",
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 396,
+      "brand": "AllCall",
+      "name": "AllCall P10",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 533,
+      "brand": "Apple",
+      "name": "iPhone 11",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "Marketplace average asking price",
+      "missing": []
+    },
+    {
+      "id": 30,
+      "brand": "Apple",
+      "name": "iPhone 11 Pro",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "Marketplace average asking price",
+      "missing": []
+    },
+    {
+      "id": 32,
+      "brand": "Apple",
+      "name": "iPhone 11 Pro Max",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "Marketplace average asking price",
+      "missing": []
+    },
+    {
+      "id": 33,
+      "brand": "Apple",
+      "name": "iPhone 12 mini",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "Marketplace average asking price",
+      "missing": []
+    },
+    {
+      "id": 503,
+      "brand": "Apple",
+      "name": "iPhone 13",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "Marketplace average asking price",
+      "missing": []
+    },
+    {
+      "id": 34,
+      "brand": "Apple",
+      "name": "iPhone 13 mini",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "Marketplace average asking price",
+      "missing": []
+    },
+    {
+      "id": 504,
+      "brand": "Apple",
+      "name": "iPhone 14",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "Marketplace average asking price",
+      "missing": []
+    },
+    {
+      "id": 36,
+      "brand": "Apple",
+      "name": "iPhone 14 Plus",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "Marketplace average asking price",
+      "missing": [
+        "operating_system"
+      ]
+    },
+    {
+      "id": 35,
+      "brand": "Apple",
+      "name": "iPhone 14 Pro",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "Marketplace average asking price",
+      "missing": [
+        "operating_system"
+      ]
+    },
+    {
+      "id": 37,
+      "brand": "Apple",
+      "name": "iPhone 14 Pro Max",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "Marketplace average asking price",
+      "missing": [
+        "operating_system"
+      ]
+    },
+    {
+      "id": 505,
+      "brand": "Apple",
+      "name": "iPhone 15",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "Marketplace average asking price",
+      "missing": []
+    },
+    {
+      "id": 38,
+      "brand": "Apple",
+      "name": "iPhone 15 Plus",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "Marketplace average asking price",
+      "missing": [
+        "operating_system"
+      ]
+    },
+    {
+      "id": 1,
+      "brand": "Apple",
+      "name": "iPhone 15 Pro",
+      "status": "core-specs-source-checked",
+      "reason": null,
+      "spec_source": "https://support.apple.com/en-us/111829",
+      "price_status": "Observed refurbished listing",
+      "missing": []
+    },
+    {
+      "id": 41,
+      "brand": "Apple",
+      "name": "iPhone 15 Pro Max",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "Marketplace average asking price",
+      "missing": [
+        "operating_system"
+      ]
+    },
+    {
+      "id": 506,
+      "brand": "Apple",
+      "name": "iPhone 16",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "Marketplace average asking price",
+      "missing": []
+    },
+    {
+      "id": 534,
+      "brand": "Apple",
+      "name": "iPhone 16 Plus",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "Marketplace average asking price",
+      "missing": []
+    },
+    {
+      "id": 40,
+      "brand": "Apple",
+      "name": "iPhone 16 Pro",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "Marketplace average asking price",
+      "missing": [
+        "operating_system"
+      ]
+    },
+    {
+      "id": 43,
+      "brand": "Apple",
+      "name": "iPhone 16 Pro Max",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "Marketplace average asking price",
+      "missing": [
+        "operating_system"
+      ]
+    },
+    {
+      "id": 535,
+      "brand": "Apple",
+      "name": "iPhone 16e",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "Marketplace average asking price",
+      "missing": []
+    },
+    {
+      "id": 42,
+      "brand": "Apple",
+      "name": "iPhone 17 Pro",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "Marketplace average asking price",
+      "missing": [
+        "operating_system"
+      ]
+    },
+    {
+      "id": 31,
+      "brand": "Apple",
+      "name": "iPhone 8",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "Marketplace average asking price",
+      "missing": []
+    },
+    {
+      "id": 44,
+      "brand": "Apple",
+      "name": "iPhone SE (1st Generation) [2016]",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": []
+    },
+    {
+      "id": 28,
+      "brand": "Apple",
+      "name": "iPhone SE (3rd Generation) [2022]",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": []
+    },
+    {
+      "id": 563,
+      "brand": "ASUS",
+      "name": "ROG Phone 8 Pro",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": []
+    },
+    {
+      "id": 176,
+      "brand": "Balmuda",
+      "name": "Balmuda Phone",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 211,
+      "brand": "Beetel",
+      "name": "Beetel GD428",
+      "status": "archived",
+      "reason": "Non-smartphone or inherited excluded record; retained in raw backup",
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 236,
+      "brand": "Bkix",
+      "name": "Bkix Q2",
+      "status": "archived",
+      "reason": "Non-smartphone or inherited excluded record; retained in raw backup",
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "ram",
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 221,
+      "brand": "BlackZone",
+      "name": "BlackZone S7",
+      "status": "archived",
+      "reason": "Non-smartphone or inherited excluded record; retained in raw backup",
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 390,
+      "brand": "BLU",
+      "name": "Advance 4.0 L",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "ram",
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 149,
+      "brand": "BLU",
+      "name": "Advance A5",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "ram",
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 145,
+      "brand": "BLU",
+      "name": "C5",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "ram",
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 26,
+      "brand": "BLU",
+      "name": "C5L",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 113,
+      "brand": "BLU",
+      "name": "C6",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 45,
+      "brand": "BLU",
+      "name": "C6L",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 157,
+      "brand": "BLU",
+      "name": "Dash 4.5",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 319,
+      "brand": "BLU",
+      "name": "Dash L",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 137,
+      "brand": "BLU",
+      "name": "Dash L4",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "operating_system"
+      ]
+    },
+    {
+      "id": 246,
+      "brand": "BLU",
+      "name": "Dash M",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "ram",
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 247,
+      "brand": "BLU",
+      "name": "Dash X",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 295,
+      "brand": "BLU",
+      "name": "Dash X Plus",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 153,
+      "brand": "BLU",
+      "name": "Energy Diamond",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "operating_system"
+      ]
+    },
+    {
+      "id": 366,
+      "brand": "BLU",
+      "name": "Energy X Plus",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 2,
+      "brand": "BLU",
+      "name": "G5",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 3,
+      "brand": "BLU",
+      "name": "G6",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 27,
+      "brand": "BLU",
+      "name": "G9",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 139,
+      "brand": "BLU",
+      "name": "Grand X",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 177,
+      "brand": "BLU",
+      "name": "Life Mark",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "operating_system"
+      ]
+    },
+    {
+      "id": 142,
+      "brand": "BLU",
+      "name": "Life One X2 Mini",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "operating_system"
+      ]
+    },
+    {
+      "id": 141,
+      "brand": "BLU",
+      "name": "Pure View",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "operating_system"
+      ]
+    },
+    {
+      "id": 138,
+      "brand": "BLU",
+      "name": "R2",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 385,
+      "brand": "BLU",
+      "name": "Studio C",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 367,
+      "brand": "BLU",
+      "name": "Studio C 5+5",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 429,
+      "brand": "BLU",
+      "name": "Studio G",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 201,
+      "brand": "BLU",
+      "name": "Studio G HD",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 223,
+      "brand": "BLU",
+      "name": "Studio G Plus",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 154,
+      "brand": "BLU",
+      "name": "Studio G2",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "operating_system"
+      ]
+    },
+    {
+      "id": 144,
+      "brand": "BLU",
+      "name": "Studio J5",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "operating_system"
+      ]
+    },
+    {
+      "id": 146,
+      "brand": "BLU",
+      "name": "Studio J8 LTE",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "operating_system"
+      ]
+    },
+    {
+      "id": 271,
+      "brand": "BLU",
+      "name": "Studio Selfie",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 352,
+      "brand": "BLU",
+      "name": "Studio XL",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 199,
+      "brand": "BLU",
+      "name": "Vivo 5",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 87,
+      "brand": "BLU",
+      "name": "Vivo XI",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "operating_system"
+      ]
+    },
+    {
+      "id": 65,
+      "brand": "Celkon",
+      "name": "C70MM",
+      "status": "archived",
+      "reason": "Non-smartphone or inherited excluded record; retained in raw backup",
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 380,
+      "brand": "Doov",
+      "name": "Doov X11 Pro",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 476,
+      "brand": "Doro",
+      "name": "1360",
+      "status": "archived",
+      "reason": "Non-smartphone or inherited excluded record; retained in raw backup",
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 463,
+      "brand": "Doro",
+      "name": "1362",
+      "status": "archived",
+      "reason": "Non-smartphone or inherited excluded record; retained in raw backup",
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 475,
+      "brand": "Doro",
+      "name": "1370",
+      "status": "archived",
+      "reason": "Non-smartphone or inherited excluded record; retained in raw backup",
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 462,
+      "brand": "Doro",
+      "name": "1372",
+      "status": "archived",
+      "reason": "Non-smartphone or inherited excluded record; retained in raw backup",
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 451,
+      "brand": "Doro",
+      "name": "1380",
+      "status": "archived",
+      "reason": "Non-smartphone or inherited excluded record; retained in raw backup",
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "ram",
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 474,
+      "brand": "Doro",
+      "name": "2404",
+      "status": "archived",
+      "reason": "Non-smartphone or inherited excluded record; retained in raw backup",
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 473,
+      "brand": "Doro",
+      "name": "5030",
+      "status": "archived",
+      "reason": "Non-smartphone or inherited excluded record; retained in raw backup",
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 461,
+      "brand": "Doro",
+      "name": "540X",
+      "status": "archived",
+      "reason": "Non-smartphone or inherited excluded record; retained in raw backup",
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 472,
+      "brand": "Doro",
+      "name": "5516",
+      "status": "archived",
+      "reason": "Non-smartphone or inherited excluded record; retained in raw backup",
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 460,
+      "brand": "Doro",
+      "name": "5517",
+      "status": "archived",
+      "reason": "Non-smartphone or inherited excluded record; retained in raw backup",
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 453,
+      "brand": "Doro",
+      "name": "5860",
+      "status": "archived",
+      "reason": "Non-smartphone or inherited excluded record; retained in raw backup",
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "ram",
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 459,
+      "brand": "Doro",
+      "name": "6030",
+      "status": "archived",
+      "reason": "Non-smartphone or inherited excluded record; retained in raw backup",
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 468,
+      "brand": "Doro",
+      "name": "6031",
+      "status": "archived",
+      "reason": "Non-smartphone or inherited excluded record; retained in raw backup",
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 450,
+      "brand": "Doro",
+      "name": "6040",
+      "status": "archived",
+      "reason": "Non-smartphone or inherited excluded record; retained in raw backup",
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "ram",
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 467,
+      "brand": "Doro",
+      "name": "6041",
+      "status": "archived",
+      "reason": "Non-smartphone or inherited excluded record; retained in raw backup",
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "ram",
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 471,
+      "brand": "Doro",
+      "name": "6050",
+      "status": "archived",
+      "reason": "Non-smartphone or inherited excluded record; retained in raw backup",
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 470,
+      "brand": "Doro",
+      "name": "6051",
+      "status": "archived",
+      "reason": "Non-smartphone or inherited excluded record; retained in raw backup",
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 464,
+      "brand": "Doro",
+      "name": "6061",
+      "status": "archived",
+      "reason": "Non-smartphone or inherited excluded record; retained in raw backup",
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "ram",
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 469,
+      "brand": "Doro",
+      "name": "6521",
+      "status": "archived",
+      "reason": "Non-smartphone or inherited excluded record; retained in raw backup",
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 477,
+      "brand": "Doro",
+      "name": "6530",
+      "status": "archived",
+      "reason": "Non-smartphone or inherited excluded record; retained in raw backup",
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 458,
+      "brand": "Doro",
+      "name": "6820",
+      "status": "archived",
+      "reason": "Non-smartphone or inherited excluded record; retained in raw backup",
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "ram",
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 456,
+      "brand": "Doro",
+      "name": "6880",
+      "status": "archived",
+      "reason": "Non-smartphone or inherited excluded record; retained in raw backup",
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "ram",
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 449,
+      "brand": "Doro",
+      "name": "7000H",
+      "status": "archived",
+      "reason": "Non-smartphone or inherited excluded record; retained in raw backup",
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "ram",
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 466,
+      "brand": "Doro",
+      "name": "7011",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "ram",
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 479,
+      "brand": "Doro",
+      "name": "7070",
+      "status": "archived",
+      "reason": "Non-smartphone or inherited excluded record; retained in raw backup",
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "ram",
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 457,
+      "brand": "Doro",
+      "name": "730X",
+      "status": "archived",
+      "reason": "Non-smartphone or inherited excluded record; retained in raw backup",
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "ram",
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 452,
+      "brand": "Doro",
+      "name": "780X",
+      "status": "archived",
+      "reason": "Non-smartphone or inherited excluded record; retained in raw backup",
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "ram",
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 480,
+      "brand": "Doro",
+      "name": "8100",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 465,
+      "brand": "Doro",
+      "name": "PhoneEasy 530X",
+      "status": "archived",
+      "reason": "Non-smartphone or inherited excluded record; retained in raw backup",
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 66,
+      "brand": "Fairphone",
+      "name": "5",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 134,
+      "brand": "Fly",
+      "name": "Fly E350",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 130,
+      "brand": "Fly",
+      "name": "Fly Life Geo",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 96,
+      "brand": "Fly",
+      "name": "Fly S288",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 116,
+      "brand": "Google",
+      "name": "Pixel 6",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": []
+    },
+    {
+      "id": 111,
+      "brand": "Google",
+      "name": "Pixel 6 Pro",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "Marketplace average asking price",
+      "missing": []
+    },
+    {
+      "id": 544,
+      "brand": "Google",
+      "name": "Pixel 6a",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "Marketplace average asking price",
+      "missing": []
+    },
+    {
+      "id": 118,
+      "brand": "Google",
+      "name": "Pixel 7",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "Marketplace average asking price",
+      "missing": []
+    },
+    {
+      "id": 117,
+      "brand": "Google",
+      "name": "Pixel 7 Pro",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "Marketplace average asking price",
+      "missing": []
+    },
+    {
+      "id": 545,
+      "brand": "Google",
+      "name": "Pixel 7a",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "Marketplace average asking price",
+      "missing": []
+    },
+    {
+      "id": 120,
+      "brand": "Google",
+      "name": "Pixel 8",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "Marketplace average asking price",
+      "missing": []
+    },
+    {
+      "id": 119,
+      "brand": "Google",
+      "name": "Pixel 8 Pro",
+      "status": "core-specs-source-checked",
+      "reason": null,
+      "spec_source": "https://support.google.com/pixelphone/answer/7158570?hl=en",
+      "price_status": "Marketplace average asking price",
+      "missing": []
+    },
+    {
+      "id": 121,
+      "brand": "Google",
+      "name": "Pixel 8a",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "Marketplace average asking price",
+      "missing": []
+    },
+    {
+      "id": 515,
+      "brand": "Google",
+      "name": "Pixel 9",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "Marketplace average asking price",
+      "missing": []
+    },
+    {
+      "id": 516,
+      "brand": "Google",
+      "name": "Pixel 9 Pro",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "Marketplace average asking price",
+      "missing": []
+    },
+    {
+      "id": 122,
+      "brand": "Google",
+      "name": "Pixel 9 Pro Fold",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "Marketplace average asking price",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 546,
+      "brand": "Google",
+      "name": "Pixel 9a",
+      "status": "core-specs-source-checked",
+      "reason": null,
+      "spec_source": "https://store.google.com/us/product/pixel_9a_specs?hl=en-US",
+      "price_status": "Marketplace average asking price",
+      "missing": []
+    },
+    {
+      "id": 135,
+      "brand": "Gree",
+      "name": "Gree Tosot G7",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 562,
+      "brand": "Honor",
+      "name": "X9b",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": []
+    },
+    {
+      "id": 126,
+      "brand": "Huawei",
+      "name": "Mate 70",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 125,
+      "brand": "Huawei",
+      "name": "Mate 70 Pro",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 123,
+      "brand": "Huawei",
+      "name": "Mate 70 Pro+",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 127,
+      "brand": "Huawei",
+      "name": "nova 12 Pro",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 132,
+      "brand": "Huawei",
+      "name": "nova 12 SE",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 128,
+      "brand": "Huawei",
+      "name": "nova 12 Ultra",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 129,
+      "brand": "Huawei",
+      "name": "nova 12i",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 90,
+      "brand": "Huawei",
+      "name": "P8 Dual SIM",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 110,
+      "brand": "Huawei",
+      "name": "P8 Max",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 85,
+      "brand": "Huawei",
+      "name": "P8 Premium Dual SIM",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 133,
+      "brand": "Huawei",
+      "name": "Pura 70",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 131,
+      "brand": "Huawei",
+      "name": "Pura 70 Pro",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 124,
+      "brand": "Huawei",
+      "name": "Pura 70 Ultra",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 384,
+      "brand": "Huawei",
+      "name": "T156",
+      "status": "archived",
+      "reason": "Non-smartphone or inherited excluded record; retained in raw backup",
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 143,
+      "brand": "Huawei",
+      "name": "T330",
+      "status": "archived",
+      "reason": "Non-smartphone or inherited excluded record; retained in raw backup",
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 549,
+      "brand": "Infinix",
+      "name": "Hot 40",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": []
+    },
+    {
+      "id": 550,
+      "brand": "Infinix",
+      "name": "Hot 40i",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": []
+    },
+    {
+      "id": 551,
+      "brand": "Infinix",
+      "name": "Note 40",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": []
+    },
+    {
+      "id": 525,
+      "brand": "Infinix",
+      "name": "Note 40 Pro",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": []
+    },
+    {
+      "id": 526,
+      "brand": "Infinix",
+      "name": "Note 40 Pro 5G",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": []
+    },
+    {
+      "id": 530,
+      "brand": "Infinix",
+      "name": "Note 40 Pro 5G Racing Edition",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 552,
+      "brand": "Infinix",
+      "name": "Smart 8",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": []
+    },
+    {
+      "id": 557,
+      "brand": "itel",
+      "name": "P55 5G",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": []
+    },
+    {
+      "id": 556,
+      "brand": "itel",
+      "name": "S23",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": []
+    },
+    {
+      "id": 356,
+      "brand": "Keneksi",
+      "name": "Keneksi Apollo",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "ram",
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 482,
+      "brand": "Keneksi",
+      "name": "Keneksi Beta",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "ram",
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 317,
+      "brand": "Keneksi",
+      "name": "Keneksi Chance",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "ram",
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 312,
+      "brand": "Keneksi",
+      "name": "Keneksi Choice",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "ram",
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 270,
+      "brand": "Keneksi",
+      "name": "Keneksi Crystal",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 250,
+      "brand": "Keneksi",
+      "name": "Keneksi Dew",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "ram",
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 178,
+      "brand": "Keneksi",
+      "name": "Keneksi Dream",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 175,
+      "brand": "Keneksi",
+      "name": "Keneksi Ellips",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 67,
+      "brand": "Keneksi",
+      "name": "Keneksi Fire 2",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 46,
+      "brand": "Keneksi",
+      "name": "Keneksi Flora",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "ram",
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 4,
+      "brand": "Keneksi",
+      "name": "Keneksi Glass",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "ram",
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 455,
+      "brand": "Keneksi",
+      "name": "Keneksi Rock",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "ram",
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 410,
+      "brand": "LG",
+      "name": "Accolade",
+      "status": "archived",
+      "reason": "Non-smartphone or inherited excluded record; retained in raw backup",
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 115,
+      "brand": "LG",
+      "name": "VX5500",
+      "status": "archived",
+      "reason": "Non-smartphone or inherited excluded record; retained in raw backup",
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 492,
+      "brand": "LG",
+      "name": "Wine II",
+      "status": "archived",
+      "reason": "Non-smartphone or inherited excluded record; retained in raw backup",
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 112,
+      "brand": "Micromax",
+      "name": "C205",
+      "status": "archived",
+      "reason": "Non-smartphone or inherited excluded record; retained in raw backup",
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "ram",
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 29,
+      "brand": "Micromax",
+      "name": "D321",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "ram",
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 388,
+      "brand": "Micromax",
+      "name": "Q25",
+      "status": "archived",
+      "reason": "Non-smartphone or inherited excluded record; retained in raw backup",
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 224,
+      "brand": "Micromax",
+      "name": "X082",
+      "status": "archived",
+      "reason": "Non-smartphone or inherited excluded record; retained in raw backup",
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 200,
+      "brand": "Micromax",
+      "name": "X091",
+      "status": "archived",
+      "reason": "Non-smartphone or inherited excluded record; retained in raw backup",
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 114,
+      "brand": "Micromax",
+      "name": "X234i",
+      "status": "archived",
+      "reason": "Non-smartphone or inherited excluded record; retained in raw backup",
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 340,
+      "brand": "Micromax",
+      "name": "X287i",
+      "status": "archived",
+      "reason": "Non-smartphone or inherited excluded record; retained in raw backup",
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 407,
+      "brand": "Micromax",
+      "name": "X353",
+      "status": "archived",
+      "reason": "Non-smartphone or inherited excluded record; retained in raw backup",
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 478,
+      "brand": "Microsoft",
+      "name": "Surface Pro 7 Plus",
+      "status": "archived",
+      "reason": "Non-smartphone or inherited excluded record; retained in raw backup",
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "ram",
+        "display",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 100,
+      "brand": "Motorola",
+      "name": "A50",
+      "status": "archived",
+      "reason": "Non-smartphone or inherited excluded record; retained in raw backup",
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "ram",
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 99,
+      "brand": "Motorola",
+      "name": "A70",
+      "status": "archived",
+      "reason": "Non-smartphone or inherited excluded record; retained in raw backup",
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 238,
+      "brand": "Motorola",
+      "name": "DROID RAZR M",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 252,
+      "brand": "Motorola",
+      "name": "DROID RAZR MAXX HD",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 106,
+      "brand": "Motorola",
+      "name": "Edge 2021",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 140,
+      "brand": "Motorola",
+      "name": "Edge 30 Neo",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 148,
+      "brand": "Motorola",
+      "name": "Edge 30 Pro",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 147,
+      "brand": "Motorola",
+      "name": "Edge 30 Ultra",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 173,
+      "brand": "Motorola",
+      "name": "Edge 50 Fusion",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "camera"
+      ]
+    },
+    {
+      "id": 168,
+      "brand": "Motorola",
+      "name": "Edge 50 Neo",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 164,
+      "brand": "Motorola",
+      "name": "Edge 50 Pro",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 158,
+      "brand": "Motorola",
+      "name": "Edge 50 Ultra",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 163,
+      "brand": "Motorola",
+      "name": "Edge 60",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 160,
+      "brand": "Motorola",
+      "name": "Edge 60 Neo",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 161,
+      "brand": "Motorola",
+      "name": "Edge 60 Pro",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 165,
+      "brand": "Motorola",
+      "name": "Edge 60 Stylus",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 167,
+      "brand": "Motorola",
+      "name": "Edge 60s",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 101,
+      "brand": "Motorola",
+      "name": "Edge Lite",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 104,
+      "brand": "Motorola",
+      "name": "Edge S Pro",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 69,
+      "brand": "Motorola",
+      "name": "Edge+ 2022",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 180,
+      "brand": "Motorola",
+      "name": "G96",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 408,
+      "brand": "Motorola",
+      "name": "Moto E 2020",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 159,
+      "brand": "Motorola",
+      "name": "Moto E14",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 166,
+      "brand": "Motorola",
+      "name": "Moto E15",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 169,
+      "brand": "Motorola",
+      "name": "Moto E20",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 170,
+      "brand": "Motorola",
+      "name": "Moto E22",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 105,
+      "brand": "Motorola",
+      "name": "Moto E22s",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 150,
+      "brand": "Motorola",
+      "name": "Moto E30",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 98,
+      "brand": "Motorola",
+      "name": "Moto E30 Dual SIM",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 179,
+      "brand": "Motorola",
+      "name": "Moto E32 (India)",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 189,
+      "brand": "Motorola",
+      "name": "Moto E32s",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 93,
+      "brand": "Motorola",
+      "name": "Moto E40 Dual SIM",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 485,
+      "brand": "Motorola",
+      "name": "Moto E5 Dual SIM",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 490,
+      "brand": "Motorola",
+      "name": "Moto E5 Supra",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 430,
+      "brand": "Motorola",
+      "name": "Moto E6 Play Dual SIM",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 92,
+      "brand": "Motorola",
+      "name": "Moto E7i Power Dual SIM",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 88,
+      "brand": "Motorola",
+      "name": "Moto Edge S30",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 82,
+      "brand": "Motorola",
+      "name": "Moto Edge X30 Under Screen Camera",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 209,
+      "brand": "Motorola",
+      "name": "Moto G (2022)",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 205,
+      "brand": "Motorola",
+      "name": "Moto G (2023)",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 195,
+      "brand": "Motorola",
+      "name": "Moto G (2024)",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 191,
+      "brand": "Motorola",
+      "name": "Moto G (2025)",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 212,
+      "brand": "Motorola",
+      "name": "Moto G 5G Plus",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 208,
+      "brand": "Motorola",
+      "name": "Moto G Play (2026)",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 196,
+      "brand": "Motorola",
+      "name": "Moto G Power (2024)",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 187,
+      "brand": "Motorola",
+      "name": "Moto G Power (2025)",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 97,
+      "brand": "Motorola",
+      "name": "Moto G Power 2022",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 218,
+      "brand": "Motorola",
+      "name": "Moto G Power 5G",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 109,
+      "brand": "Motorola",
+      "name": "Moto G Pure",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 83,
+      "brand": "Motorola",
+      "name": "Moto G Stylus 2022",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 215,
+      "brand": "Motorola",
+      "name": "Moto G Stylus 5G",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 207,
+      "brand": "Motorola",
+      "name": "Moto G Stylus 5G (2022)",
+      "status": "archived",
+      "reason": "Duplicate of 68",
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 197,
+      "brand": "Motorola",
+      "name": "Moto G Stylus 5G (2023)",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 188,
+      "brand": "Motorola",
+      "name": "Moto G Stylus 5G (2024)",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 68,
+      "brand": "Motorola",
+      "name": "Moto G Stylus 5G 2022",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 151,
+      "brand": "Motorola",
+      "name": "Moto G100",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 219,
+      "brand": "Motorola",
+      "name": "Moto G14",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 198,
+      "brand": "Motorola",
+      "name": "Moto G15 Power",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 216,
+      "brand": "Motorola",
+      "name": "Moto G200 5G",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 172,
+      "brand": "Motorola",
+      "name": "Moto G22",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 162,
+      "brand": "Motorola",
+      "name": "Moto G23",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 203,
+      "brand": "Motorola",
+      "name": "Moto G24",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 217,
+      "brand": "Motorola",
+      "name": "Moto G24 Power",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 108,
+      "brand": "Motorola",
+      "name": "Moto G30 Dual SIM",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 174,
+      "brand": "Motorola",
+      "name": "Moto G32",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 193,
+      "brand": "Motorola",
+      "name": "Moto G34",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 183,
+      "brand": "Motorola",
+      "name": "Moto G35",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 186,
+      "brand": "Motorola",
+      "name": "Moto G36",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 95,
+      "brand": "Motorola",
+      "name": "Moto G40 Fusion Dual SIM",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 94,
+      "brand": "Motorola",
+      "name": "Moto G41 Dual SIM",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 202,
+      "brand": "Motorola",
+      "name": "Moto G42",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 182,
+      "brand": "Motorola",
+      "name": "Moto G45",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 206,
+      "brand": "Motorola",
+      "name": "Moto G50",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 214,
+      "brand": "Motorola",
+      "name": "Moto G50 5G",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 89,
+      "brand": "Motorola",
+      "name": "Moto G50 5G Dual SIM",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 102,
+      "brand": "Motorola",
+      "name": "Moto G50 Dual SIM",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 210,
+      "brand": "Motorola",
+      "name": "Moto G51 5G",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 86,
+      "brand": "Motorola",
+      "name": "Moto G51 Dual SIM",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 136,
+      "brand": "Motorola",
+      "name": "Moto G53",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 454,
+      "brand": "Motorola",
+      "name": "Moto G53 Dual SIM",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 181,
+      "brand": "Motorola",
+      "name": "Moto G54",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 192,
+      "brand": "Motorola",
+      "name": "Moto G55",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 484,
+      "brand": "Motorola",
+      "name": "Moto G6 Play Dual SIM",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 491,
+      "brand": "Motorola",
+      "name": "Moto G6 Plus Dual SIM",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 107,
+      "brand": "Motorola",
+      "name": "Moto G60 Dual SIM",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 156,
+      "brand": "Motorola",
+      "name": "Moto G62 (India)",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 155,
+      "brand": "Motorola",
+      "name": "Moto G62 5G",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 194,
+      "brand": "Motorola",
+      "name": "Moto G64",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 481,
+      "brand": "Motorola",
+      "name": "Moto G7 Dual SIM",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 483,
+      "brand": "Motorola",
+      "name": "Moto G7 Play Dual SIM",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 213,
+      "brand": "Motorola",
+      "name": "Moto G71 5G",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 91,
+      "brand": "Motorola",
+      "name": "Moto G71 Dual SIM",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 220,
+      "brand": "Motorola",
+      "name": "Moto G71s",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 185,
+      "brand": "Motorola",
+      "name": "Moto G75",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 428,
+      "brand": "Motorola",
+      "name": "Moto G8 Plus Dual SIM",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 432,
+      "brand": "Motorola",
+      "name": "Moto G8 Power Dual SIM",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 171,
+      "brand": "Motorola",
+      "name": "Moto G82",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 190,
+      "brand": "Motorola",
+      "name": "Moto G84",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 184,
+      "brand": "Motorola",
+      "name": "Moto G85",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 229,
+      "brand": "Motorola",
+      "name": "Moto S50",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 103,
+      "brand": "Motorola",
+      "name": "Moto Tab G20",
+      "status": "archived",
+      "reason": "Non-smartphone or inherited excluded record; retained in raw backup",
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 447,
+      "brand": "Motorola",
+      "name": "One Action Dual SIM",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 486,
+      "brand": "Motorola",
+      "name": "One Dual SIM",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 487,
+      "brand": "Motorola",
+      "name": "One Power Dual SIM",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 489,
+      "brand": "Motorola",
+      "name": "P30 Note Dual SIM",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 488,
+      "brand": "Motorola",
+      "name": "P30 Play",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 235,
+      "brand": "Motorola",
+      "name": "Razr 2019",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 231,
+      "brand": "Motorola",
+      "name": "Razr 2022",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 234,
+      "brand": "Motorola",
+      "name": "Razr 2024",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 227,
+      "brand": "Motorola",
+      "name": "Razr 40",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 225,
+      "brand": "Motorola",
+      "name": "Razr 50",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 228,
+      "brand": "Motorola",
+      "name": "Razr 50 Ultra",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 237,
+      "brand": "Motorola",
+      "name": "Razr 5G",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 233,
+      "brand": "Motorola",
+      "name": "Razr 60",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 230,
+      "brand": "Motorola",
+      "name": "Razr 60 Ultra",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 249,
+      "brand": "Motorola",
+      "name": "RAZR D1",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 255,
+      "brand": "Motorola",
+      "name": "RAZR HD XT925",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 244,
+      "brand": "Motorola",
+      "name": "RAZR i XT890",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 257,
+      "brand": "Motorola",
+      "name": "RAZR M XT905",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 256,
+      "brand": "Motorola",
+      "name": "RAZR MAXX",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 251,
+      "brand": "Motorola",
+      "name": "RAZR maxx V6",
+      "status": "archived",
+      "reason": "Non-smartphone or inherited excluded record; retained in raw backup",
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 254,
+      "brand": "Motorola",
+      "name": "RAZR V MT887",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 258,
+      "brand": "Motorola",
+      "name": "RAZR V XT885",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 253,
+      "brand": "Motorola",
+      "name": "RAZR V XT889",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 239,
+      "brand": "Motorola",
+      "name": "RAZR V3",
+      "status": "archived",
+      "reason": "Non-smartphone or inherited excluded record; retained in raw backup",
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 241,
+      "brand": "Motorola",
+      "name": "RAZR V3i",
+      "status": "archived",
+      "reason": "Non-smartphone or inherited excluded record; retained in raw backup",
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 240,
+      "brand": "Motorola",
+      "name": "RAZR V3xx",
+      "status": "archived",
+      "reason": "Non-smartphone or inherited excluded record; retained in raw backup",
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 242,
+      "brand": "Motorola",
+      "name": "RAZR XT910",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 232,
+      "brand": "Motorola",
+      "name": "Razr+ 2025",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 222,
+      "brand": "Motorola",
+      "name": "RAZR2 V8",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 243,
+      "brand": "Motorola",
+      "name": "RAZR2 V9",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 226,
+      "brand": "Motorola",
+      "name": "S50 Neo",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 248,
+      "brand": "Nokia",
+      "name": "105",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 266,
+      "brand": "Nokia",
+      "name": "105 (2015)",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 264,
+      "brand": "Nokia",
+      "name": "105 (2017)",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 261,
+      "brand": "Nokia",
+      "name": "105 (2019)",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 265,
+      "brand": "Nokia",
+      "name": "105 (2022)",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 259,
+      "brand": "Nokia",
+      "name": "105 (2023)",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 262,
+      "brand": "Nokia",
+      "name": "105 (2024)",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 263,
+      "brand": "Nokia",
+      "name": "105 4G (2023)",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 260,
+      "brand": "Nokia",
+      "name": "105 4G 2nd Edition",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 267,
+      "brand": "Nokia",
+      "name": "105 Dual SIM (2015)",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 268,
+      "brand": "Nokia",
+      "name": "108 4G (2024)",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 245,
+      "brand": "Nokia",
+      "name": "108 Dual SIM",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 273,
+      "brand": "Nokia",
+      "name": "110",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 280,
+      "brand": "Nokia",
+      "name": "110 (2019)",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 278,
+      "brand": "Nokia",
+      "name": "110 (2022)",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 272,
+      "brand": "Nokia",
+      "name": "110 (2023)",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 269,
+      "brand": "Nokia",
+      "name": "110 4G 2nd Edition",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 281,
+      "brand": "Nokia",
+      "name": "1100",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 286,
+      "brand": "Nokia",
+      "name": "1101",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 293,
+      "brand": "Nokia",
+      "name": "225 4G",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 283,
+      "brand": "Nokia",
+      "name": "235 4G (2024)",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 282,
+      "brand": "Nokia",
+      "name": "2720 Flip",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 294,
+      "brand": "Nokia",
+      "name": "2720 fold",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 285,
+      "brand": "Nokia",
+      "name": "2720 V Flip",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 287,
+      "brand": "Nokia",
+      "name": "3210 (1999)",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 291,
+      "brand": "Nokia",
+      "name": "5710 XpressAudio",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 284,
+      "brand": "Nokia",
+      "name": "800 Tough",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 274,
+      "brand": "Nokia",
+      "name": "800c",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 276,
+      "brand": "Nokia",
+      "name": "C2",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 288,
+      "brand": "Nokia",
+      "name": "C2 2nd Edition",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 303,
+      "brand": "Nokia",
+      "name": "C2 Tennen",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 307,
+      "brand": "Nokia",
+      "name": "C2-00",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 290,
+      "brand": "Nokia",
+      "name": "C2-01",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 306,
+      "brand": "Nokia",
+      "name": "C2-02",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 308,
+      "brand": "Nokia",
+      "name": "C2-05",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 304,
+      "brand": "Nokia",
+      "name": "C2-06",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 275,
+      "brand": "Nokia",
+      "name": "C20",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 309,
+      "brand": "Nokia",
+      "name": "C20 Plus",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 277,
+      "brand": "Nokia",
+      "name": "C21",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 279,
+      "brand": "Nokia",
+      "name": "C210",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 292,
+      "brand": "Nokia",
+      "name": "C22",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 311,
+      "brand": "Nokia",
+      "name": "G21",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 313,
+      "brand": "Nokia",
+      "name": "G22",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 310,
+      "brand": "Nokia",
+      "name": "G400",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 289,
+      "brand": "Nokia",
+      "name": "Lumia 800",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 297,
+      "brand": "Nokia",
+      "name": "T10",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 298,
+      "brand": "Nokia",
+      "name": "T20",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 299,
+      "brand": "Nokia",
+      "name": "X10",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 300,
+      "brand": "Nokia",
+      "name": "X30",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 314,
+      "brand": "Nothing",
+      "name": "Phone (2)",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 529,
+      "brand": "Nothing",
+      "name": "Phone (2a)",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "ram",
+        "storage",
+        "battery"
+      ]
+    },
+    {
+      "id": 318,
+      "brand": "OnePlus",
+      "name": "10R 150W",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 301,
+      "brand": "OnePlus",
+      "name": "10T",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": []
+    },
+    {
+      "id": 302,
+      "brand": "OnePlus",
+      "name": "11",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": []
+    },
+    {
+      "id": 315,
+      "brand": "OnePlus",
+      "name": "11R",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 296,
+      "brand": "OnePlus",
+      "name": "13",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": []
+    },
+    {
+      "id": 316,
+      "brand": "OnePlus",
+      "name": "13s",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 321,
+      "brand": "OnePlus",
+      "name": "Ace 3V",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 326,
+      "brand": "OnePlus",
+      "name": "Nord 2 5G",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 323,
+      "brand": "OnePlus",
+      "name": "Nord 3",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 325,
+      "brand": "OnePlus",
+      "name": "Nord 5",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 329,
+      "brand": "OnePlus",
+      "name": "Nord CE 2 5G",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 328,
+      "brand": "OnePlus",
+      "name": "Nord CE 2 Lite 5G",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 322,
+      "brand": "OnePlus",
+      "name": "Nord CE 3 Lite",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 327,
+      "brand": "OnePlus",
+      "name": "Nord CE 5G",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 324,
+      "brand": "OnePlus",
+      "name": "Nord CE3",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 333,
+      "brand": "OnePlus",
+      "name": "Nord CE4",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 528,
+      "brand": "OnePlus",
+      "name": "Nord CE4 5G",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "camera"
+      ]
+    },
+    {
+      "id": 332,
+      "brand": "OnePlus",
+      "name": "Nord CE4 Lite",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 330,
+      "brand": "OnePlus",
+      "name": "Nord N10 5G",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 331,
+      "brand": "OnePlus",
+      "name": "Nord N200 5G",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 334,
+      "brand": "OnePlus",
+      "name": "Nord N30",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 335,
+      "brand": "OnePlus",
+      "name": "Nord N30 SE",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 336,
+      "brand": "OnePlus",
+      "name": "Nord N300",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 527,
+      "brand": "OnePlus",
+      "name": "OnePlus 12R",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": []
+    },
+    {
+      "id": 337,
+      "brand": "OnePlus",
+      "name": "Open",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 338,
+      "brand": "OnePlus",
+      "name": "Open 2",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 365,
+      "brand": "Oppo",
+      "name": "A3",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 339,
+      "brand": "Oppo",
+      "name": "A3 Pro (China)",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 354,
+      "brand": "Oppo",
+      "name": "A3x 4G",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 353,
+      "brand": "Oppo",
+      "name": "A5 (2020)",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 361,
+      "brand": "Oppo",
+      "name": "A5 (AX5)",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 370,
+      "brand": "Oppo",
+      "name": "A5 (China)",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 342,
+      "brand": "Oppo",
+      "name": "A5 4G",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 364,
+      "brand": "Oppo",
+      "name": "A5 Energy",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 357,
+      "brand": "Oppo",
+      "name": "A5 Pro 4G",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 347,
+      "brand": "Oppo",
+      "name": "A52",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 359,
+      "brand": "Oppo",
+      "name": "A53s 5G",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 341,
+      "brand": "Oppo",
+      "name": "A54",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 348,
+      "brand": "Oppo",
+      "name": "A54 5G",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 358,
+      "brand": "Oppo",
+      "name": "A54s",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 345,
+      "brand": "Oppo",
+      "name": "A55",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 350,
+      "brand": "Oppo",
+      "name": "A55 5G",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 382,
+      "brand": "Oppo",
+      "name": "A55s",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 346,
+      "brand": "Oppo",
+      "name": "A56 5G",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 379,
+      "brand": "Oppo",
+      "name": "A56s",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 360,
+      "brand": "Oppo",
+      "name": "A57",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 351,
+      "brand": "Oppo",
+      "name": "A57 4G",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 372,
+      "brand": "Oppo",
+      "name": "A57e",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 344,
+      "brand": "Oppo",
+      "name": "A57s",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 343,
+      "brand": "Oppo",
+      "name": "A58 4G",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 373,
+      "brand": "Oppo",
+      "name": "A58x",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 355,
+      "brand": "Oppo",
+      "name": "A59",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 371,
+      "brand": "Oppo",
+      "name": "A59 (2016)",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 376,
+      "brand": "Oppo",
+      "name": "A6 Pro",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 378,
+      "brand": "Oppo",
+      "name": "A6 Pro (China)",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 381,
+      "brand": "Oppo",
+      "name": "A60",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 558,
+      "brand": "Oppo",
+      "name": "A78 4G",
+      "status": "core-specs-source-checked",
+      "reason": null,
+      "spec_source": "https://www.oppo.com/ng/smartphones/series-a/a78/specs/",
+      "price_status": "unverified-price-withheld",
+      "missing": []
+    },
+    {
+      "id": 369,
+      "brand": "Oppo",
+      "name": "A79",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 559,
+      "brand": "Oppo",
+      "name": "A98 5G",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": []
+    },
+    {
+      "id": 39,
+      "brand": "Oppo",
+      "name": "AX7 Pro",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 368,
+      "brand": "Oppo",
+      "name": "Find N5",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 383,
+      "brand": "Oppo",
+      "name": "Find X5",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 374,
+      "brand": "Oppo",
+      "name": "Find X5 Lite",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 401,
+      "brand": "Oppo",
+      "name": "Find X8",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 377,
+      "brand": "Oppo",
+      "name": "Find X8 Pro",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 363,
+      "brand": "Oppo",
+      "name": "Find X8 Ultra",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 386,
+      "brand": "Oppo",
+      "name": "Find X8s",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 375,
+      "brand": "Oppo",
+      "name": "K13x",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 349,
+      "brand": "Oppo",
+      "name": "R9s Pro",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 391,
+      "brand": "Oppo",
+      "name": "Reno11",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 394,
+      "brand": "Oppo",
+      "name": "Reno11 Pro",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 395,
+      "brand": "Oppo",
+      "name": "Reno11 Pro (China)",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 398,
+      "brand": "Oppo",
+      "name": "Reno12",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 400,
+      "brand": "Oppo",
+      "name": "Reno12 (China)",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 397,
+      "brand": "Oppo",
+      "name": "Reno12 F",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 387,
+      "brand": "Oppo",
+      "name": "Reno12 F 4G",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 399,
+      "brand": "Oppo",
+      "name": "Reno12 Pro (China)",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 393,
+      "brand": "Oppo",
+      "name": "Reno13",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 402,
+      "brand": "Oppo",
+      "name": "Reno13 F",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 389,
+      "brand": "Oppo",
+      "name": "Reno13 F 4G",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 392,
+      "brand": "Oppo",
+      "name": "Reno13 Pro",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 531,
+      "brand": "POCO",
+      "name": "POCO F6",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": []
+    },
+    {
+      "id": 517,
+      "brand": "POCO",
+      "name": "POCO X6 Pro",
+      "status": "core-specs-source-checked",
+      "reason": null,
+      "spec_source": "https://www.mi.com/global/product/poco-x6-pro/specs/",
+      "price_status": "unverified-price-withheld",
+      "missing": []
+    },
+    {
+      "id": 561,
+      "brand": "Realme",
+      "name": "C55",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": []
+    },
+    {
+      "id": 536,
+      "brand": "Samsung",
+      "name": "Galaxy A05",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": []
+    },
+    {
+      "id": 537,
+      "brand": "Samsung",
+      "name": "Galaxy A05s",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": []
+    },
+    {
+      "id": 538,
+      "brand": "Samsung",
+      "name": "Galaxy A06",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": []
+    },
+    {
+      "id": 539,
+      "brand": "Samsung",
+      "name": "Galaxy A14 5G",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "Marketplace average asking price",
+      "missing": []
+    },
+    {
+      "id": 518,
+      "brand": "Samsung",
+      "name": "Galaxy A15",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": []
+    },
+    {
+      "id": 520,
+      "brand": "Samsung",
+      "name": "Galaxy A15 5G",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "Marketplace average asking price",
+      "missing": [
+        "ram",
+        "storage"
+      ]
+    },
+    {
+      "id": 540,
+      "brand": "Samsung",
+      "name": "Galaxy A24 4G",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": []
+    },
+    {
+      "id": 519,
+      "brand": "Samsung",
+      "name": "Galaxy A25 5G",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "Marketplace average asking price",
+      "missing": []
+    },
+    {
+      "id": 541,
+      "brand": "Samsung",
+      "name": "Galaxy A34 5G",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": []
+    },
+    {
+      "id": 514,
+      "brand": "Samsung",
+      "name": "Galaxy A35 5G",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "Marketplace average asking price",
+      "missing": []
+    },
+    {
+      "id": 512,
+      "brand": "Samsung",
+      "name": "Galaxy A54 5G",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "Marketplace average asking price",
+      "missing": []
+    },
+    {
+      "id": 513,
+      "brand": "Samsung",
+      "name": "Galaxy A55 5G",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": []
+    },
+    {
+      "id": 507,
+      "brand": "Samsung",
+      "name": "Galaxy S23",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "Marketplace average asking price",
+      "missing": []
+    },
+    {
+      "id": 542,
+      "brand": "Samsung",
+      "name": "Galaxy S23 Plus",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "Marketplace average asking price",
+      "missing": []
+    },
+    {
+      "id": 508,
+      "brand": "Samsung",
+      "name": "Galaxy S23 Ultra",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "Marketplace average asking price",
+      "missing": []
+    },
+    {
+      "id": 509,
+      "brand": "Samsung",
+      "name": "Galaxy S24",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "Marketplace average asking price",
+      "missing": []
+    },
+    {
+      "id": 543,
+      "brand": "Samsung",
+      "name": "Galaxy S24 Plus",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "Marketplace average asking price",
+      "missing": []
+    },
+    {
+      "id": 510,
+      "brand": "Samsung",
+      "name": "Galaxy S24 Ultra",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "Marketplace average asking price",
+      "missing": []
+    },
+    {
+      "id": 511,
+      "brand": "Samsung",
+      "name": "Galaxy S25 Ultra",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "Marketplace average asking price",
+      "missing": []
+    },
+    {
+      "id": 564,
+      "brand": "Sony",
+      "name": "Xperia 1 VI",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": []
+    },
+    {
+      "id": 25,
+      "brand": "Sony Ericsson",
+      "name": "J230i",
+      "status": "archived",
+      "reason": "Non-smartphone or inherited excluded record; retained in raw backup",
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 431,
+      "brand": "Sony Ericsson",
+      "name": "K700i",
+      "status": "archived",
+      "reason": "Non-smartphone or inherited excluded record; retained in raw backup",
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "ram",
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 81,
+      "brand": "Sony Ericsson",
+      "name": "V630i",
+      "status": "archived",
+      "reason": "Non-smartphone or inherited excluded record; retained in raw backup",
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 320,
+      "brand": "Sony Ericsson",
+      "name": "W850i",
+      "status": "archived",
+      "reason": "Non-smartphone or inherited excluded record; retained in raw backup",
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 204,
+      "brand": "Sony Ericsson",
+      "name": "Z710i",
+      "status": "archived",
+      "reason": "Non-smartphone or inherited excluded record; retained in raw backup",
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 362,
+      "brand": "TCL",
+      "name": "50 XL",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 521,
+      "brand": "TECNO",
+      "name": "CAMON 40 Pro",
+      "status": "core-specs-source-checked",
+      "reason": null,
+      "spec_source": "https://www.tecno-mobile.com/phones/tech-specs/techspecs/camon-40-pro/",
+      "price_status": "unverified-price-withheld",
+      "missing": []
+    },
+    {
+      "id": 522,
+      "brand": "TECNO",
+      "name": "CAMON 40 Pro 5G",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": []
+    },
+    {
+      "id": 555,
+      "brand": "TECNO",
+      "name": "Pova 6",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": []
+    },
+    {
+      "id": 553,
+      "brand": "TECNO",
+      "name": "Spark 20",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": []
+    },
+    {
+      "id": 554,
+      "brand": "TECNO",
+      "name": "Spark 20C",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": []
+    },
+    {
+      "id": 523,
+      "brand": "TECNO",
+      "name": "SPARK 40 Pro",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": []
+    },
+    {
+      "id": 305,
+      "brand": "Vivo",
+      "name": "X100",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 500,
+      "brand": "Vivo",
+      "name": "Y17s",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "operating_system"
+      ]
+    },
+    {
+      "id": 560,
+      "brand": "Vivo",
+      "name": "Y36 4G",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": []
+    },
+    {
+      "id": 501,
+      "brand": "Vivo",
+      "name": "Y78",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "operating_system"
+      ]
+    },
+    {
+      "id": 495,
+      "brand": "Xiaomi",
+      "name": "CC11",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "camera",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 405,
+      "brand": "Xiaomi",
+      "name": "Poco C75",
+      "status": "core-specs-source-checked",
+      "reason": null,
+      "spec_source": "https://www.mi.com/global/product/poco-c75/specs/",
+      "price_status": "unverified-price-withheld",
+      "missing": []
+    },
+    {
+      "id": 406,
+      "brand": "Xiaomi",
+      "name": "Poco C75 5G",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 409,
+      "brand": "Xiaomi",
+      "name": "Poco F7 Ultra",
+      "status": "core-specs-source-checked",
+      "reason": null,
+      "spec_source": "https://www.mi.com/global/product/poco-f7-ultra/specs/",
+      "price_status": "unverified-price-withheld",
+      "missing": []
+    },
+    {
+      "id": 411,
+      "brand": "Xiaomi",
+      "name": "Poco M6 Pro 4G",
+      "status": "core-specs-source-checked",
+      "reason": null,
+      "spec_source": "https://www.mi.com/global/product/poco-m6-pro/specs/",
+      "price_status": "unverified-price-withheld",
+      "missing": []
+    },
+    {
+      "id": 412,
+      "brand": "Xiaomi",
+      "name": "Poco M7 Pro 5G",
+      "status": "core-specs-source-checked",
+      "reason": null,
+      "spec_source": "https://www.mi.com/global/product/poco-m7-pro-5g/specs/",
+      "price_status": "unverified-price-withheld",
+      "missing": []
+    },
+    {
+      "id": 414,
+      "brand": "Xiaomi",
+      "name": "Poco X6",
+      "status": "core-specs-source-checked",
+      "reason": null,
+      "spec_source": "https://www.mi.com/global/product/poco-x6/specs/",
+      "price_status": "unverified-price-withheld",
+      "missing": []
+    },
+    {
+      "id": 415,
+      "brand": "Xiaomi",
+      "name": "Poco X6 Neo",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 413,
+      "brand": "Xiaomi",
+      "name": "Poco X6 Pro",
+      "status": "archived",
+      "reason": "Duplicate of 517",
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 416,
+      "brand": "Xiaomi",
+      "name": "Poco X7 Pro",
+      "status": "core-specs-source-checked",
+      "reason": null,
+      "spec_source": "https://www.mi.com/global/product/poco-x7-pro/specs/",
+      "price_status": "unverified-price-withheld",
+      "missing": []
+    },
+    {
+      "id": 417,
+      "brand": "Xiaomi",
+      "name": "Redmi 13C",
+      "status": "core-specs-source-checked",
+      "reason": null,
+      "spec_source": "https://www.mi.com/global/product/redmi-13c/specs/",
+      "price_status": "unverified-price-withheld",
+      "missing": []
+    },
+    {
+      "id": 418,
+      "brand": "Xiaomi",
+      "name": "Redmi 14C",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": []
+    },
+    {
+      "id": 420,
+      "brand": "Xiaomi",
+      "name": "Redmi 14C (China)",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 419,
+      "brand": "Xiaomi",
+      "name": "Redmi 14C 5G",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 547,
+      "brand": "Xiaomi",
+      "name": "Redmi Note 12 4G",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": []
+    },
+    {
+      "id": 421,
+      "brand": "Xiaomi",
+      "name": "Redmi Note 12 Pro",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 422,
+      "brand": "Xiaomi",
+      "name": "Redmi Note 12 Pro 4G",
+      "status": "core-specs-source-checked",
+      "reason": null,
+      "spec_source": "https://www.mi.com/global/product/redmi-note-12-pro/specs/",
+      "price_status": "unverified-price-withheld",
+      "missing": []
+    },
+    {
+      "id": 425,
+      "brand": "Xiaomi",
+      "name": "Redmi Note 12 Pro Speed",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 424,
+      "brand": "Xiaomi",
+      "name": "Redmi Note 12R Pro",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 423,
+      "brand": "Xiaomi",
+      "name": "Redmi Note 12T Pro",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 427,
+      "brand": "Xiaomi",
+      "name": "Redmi Note 13 4G",
+      "status": "core-specs-source-checked",
+      "reason": null,
+      "spec_source": "https://www.mi.com/global/product/redmi-note-13/specs/",
+      "price_status": "unverified-price-withheld",
+      "missing": []
+    },
+    {
+      "id": 434,
+      "brand": "Xiaomi",
+      "name": "Redmi Note 13 (China)",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 433,
+      "brand": "Xiaomi",
+      "name": "Redmi Note 13 4G",
+      "status": "archived",
+      "reason": "Duplicate of 427",
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 548,
+      "brand": "Xiaomi",
+      "name": "Redmi Note 13 5G",
+      "status": "core-specs-source-checked",
+      "reason": null,
+      "spec_source": "https://www.mi.com/global/product/redmi-note-13-5g/specs/",
+      "price_status": "unverified-price-withheld",
+      "missing": []
+    },
+    {
+      "id": 426,
+      "brand": "Xiaomi",
+      "name": "Redmi Note 13 Pro",
+      "status": "core-specs-source-checked",
+      "reason": null,
+      "spec_source": "https://www.mi.com/global/product/redmi-note-13-pro/specs/",
+      "price_status": "unverified-price-withheld",
+      "missing": []
+    },
+    {
+      "id": 524,
+      "brand": "Xiaomi",
+      "name": "Redmi Note 13 Pro 5G",
+      "status": "core-specs-source-checked",
+      "reason": null,
+      "spec_source": "https://www.mi.com/global/product/redmi-note-13-pro-5g/specs/",
+      "price_status": "unverified-price-withheld",
+      "missing": []
+    },
+    {
+      "id": 435,
+      "brand": "Xiaomi",
+      "name": "Redmi Note 13R",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 436,
+      "brand": "Xiaomi",
+      "name": "Redmi Note 13R Pro",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 438,
+      "brand": "Xiaomi",
+      "name": "Redmi Note 14 4G",
+      "status": "core-specs-source-checked",
+      "reason": null,
+      "spec_source": "https://www.mi.com/global/product/redmi-note-14/specs/",
+      "price_status": "unverified-price-withheld",
+      "missing": []
+    },
+    {
+      "id": 439,
+      "brand": "Xiaomi",
+      "name": "Redmi Note 14 5G",
+      "status": "core-specs-source-checked",
+      "reason": null,
+      "spec_source": "https://www.mi.com/global/product/redmi-note-14-5g/specs/",
+      "price_status": "unverified-price-withheld",
+      "missing": []
+    },
+    {
+      "id": 446,
+      "brand": "Xiaomi",
+      "name": "Redmi Note 14 5G (China)",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 443,
+      "brand": "Xiaomi",
+      "name": "Redmi Note 14 5G (India)",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 441,
+      "brand": "Xiaomi",
+      "name": "Redmi Note 14 Pro 4G",
+      "status": "core-specs-source-checked",
+      "reason": null,
+      "spec_source": "https://www.mi.com/global/product/redmi-note-14-pro/specs/",
+      "price_status": "unverified-price-withheld",
+      "missing": []
+    },
+    {
+      "id": 437,
+      "brand": "Xiaomi",
+      "name": "Redmi Note 14 Pro 5G",
+      "status": "core-specs-source-checked",
+      "reason": null,
+      "spec_source": "https://www.mi.com/global/product/redmi-note-14-pro-5g/specs/",
+      "price_status": "unverified-price-withheld",
+      "missing": []
+    },
+    {
+      "id": 442,
+      "brand": "Xiaomi",
+      "name": "Redmi Note 14 Pro 5G (India)",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 440,
+      "brand": "Xiaomi",
+      "name": "Redmi Note 14 Pro+ 5G",
+      "status": "core-specs-source-checked",
+      "reason": null,
+      "spec_source": "https://www.mi.com/global/product/redmi-note-14-pro-plus-5g/specs/",
+      "price_status": "unverified-price-withheld",
+      "missing": []
+    },
+    {
+      "id": 444,
+      "brand": "Xiaomi",
+      "name": "Redmi Note 14 Pro+ 5G (India)",
+      "status": "imported-unverified",
+      "reason": null,
+      "spec_source": null,
+      "price_status": "unverified-price-withheld",
+      "missing": [
+        "processor",
+        "ram",
+        "storage",
+        "display",
+        "camera",
+        "battery",
+        "operating_system"
+      ]
+    },
+    {
+      "id": 445,
+      "brand": "Xiaomi",
+      "name": "Redmi Note 14S",
+      "status": "core-specs-source-checked",
+      "reason": null,
+      "spec_source": "https://www.mi.com/global/product/redmi-note-14s/specs/",
+      "price_status": "unverified-price-withheld",
+      "missing": []
+    },
+    {
+      "id": 532,
+      "brand": "Xiaomi",
+      "name": "Xiaomi 14",
+      "status": "core-specs-source-checked",
+      "reason": null,
+      "spec_source": "https://www.mi.com/global/product/xiaomi-14/specs/",
+      "price_status": "unverified-price-withheld",
+      "missing": []
+    }
+  ]
+}
